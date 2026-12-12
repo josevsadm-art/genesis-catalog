@@ -1,1 +1,28 @@
+CONTRATO DE LICENÇA DE USO - BB Driver (inclui BB Driver D e BB Driver D Alt)
+CrownFx
+
+Leia com atenção antes de instalar. Ao instalar ou usar o BB Driver, o BB Driver D ou o BB Driver D Alt (todos chamados abaixo de "BB Driver") você concorda com os termos abaixo.
+
+1. LICENÇA
+A CrownFx concede a você uma licença pessoal, não exclusiva e intransferível para instalar e usar o BB Driver (plugins VST3 e aplicativo autônomo) em quantos computadores seus você precisar, para criar, gravar, mixar e produzir áudio, inclusive para fins comerciais. O áudio que você produz com o BB Driver é seu.
+
+2. O QUE NÃO É PERMITIDO
+a) Redistribuir, vender, alugar ou compartilhar o instalador ou os arquivos do BB Driver;
+b) Fazer engenharia reversa, descompilar ou modificar o software, exceto quando a lei permitir expressamente;
+c) Remover avisos de direitos autorais.
+
+3. PROPRIEDADE
+O BB Driver, sua interface, imagens e algoritmos são propriedade da CrownFx. Nenhum direito é transferido a você além dos descritos aqui.
+
+4. MARCAS
+O BB Driver é um produto independente. Nomes de terceiros eventualmente citados como inspiração de estilo sonoro são marcas de seus respectivos donos e não indicam afiliação, patrocínio ou endosso.
+
+5. GARANTIA E RESPONSABILIDADE
+O software é fornecido "como está", sem garantia de qualquer tipo. Em nenhuma hipótese a CrownFx responde por perda de dados, de gravações ou por danos a equipamentos de áudio decorrentes do uso. Ajuste o volume do seu sistema antes de usar: plugins de distorção podem gerar picos de nível altos.
+
+6. ENCERRAMENTO
+A licença termina automaticamente se você violar estes termos. Nesse caso, desinstale o software e apague todas as cópias.
+
+7. SOFTWARE DE TERCEIROS
+O BB Driver foi criado com o framework JUCE (juce.com). As texturas de couro usadas na renderização da interface vêm do ambientCG (licença CC0).
 
