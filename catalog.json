@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 3,
-  "issuedAt": "2026-12-12T17:45:04Z",
-  "expiresAt": "2027-06-10T17:45:04Z",
+  "sequence": 4,
+  "issuedAt": "2026-12-12T17:50:00Z",
+  "expiresAt": "2027-06-10T17:50:00Z",
   "minAppVersion": "5.0.0",
   "allowedHosts": [
     "github.com",
@@ -16,7 +16,7 @@
       "name": "BB Driver",
       "manufacturer": "CrownFx",
       "category": "Drive",
-      "summary": "Overdrive britânico clássico com três sons (Medido, Circuito e Circuito escuro): do boost limpo ao crunch de amplificador, com presets de fábrica.",
+      "summary": "Overdrive britânico clássico com três sons (Medido, Circuito e Circuito escuro), do boost limpo ao crunch, com presets de fábrica.",
       "notes": "Novo na 1.2.0: um só BB Driver com três sons; o BB Driver D e o D Alt saem da Loja.",
       "type": "free",
       "license": {
