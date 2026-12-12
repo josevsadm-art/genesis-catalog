@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 2,
-  "issuedAt": "2026-12-12T04:19:40Z",
-  "expiresAt": "2027-06-10T04:19:40Z",
+  "sequence": 3,
+  "issuedAt": "2026-12-12T17:45:04Z",
+  "expiresAt": "2027-06-10T17:45:04Z",
   "minAppVersion": "5.0.0",
   "allowedHosts": [
     "github.com",
@@ -16,23 +16,24 @@
       "name": "BB Driver",
       "manufacturer": "CrownFx",
       "category": "Drive",
-      "summary": "Overdrive da CrownFx: do boost limpo ao drive encorpado, com presets de fábrica.",
+      "summary": "Overdrive britânico clássico com três sons (Medido, Circuito e Circuito escuro): do boost limpo ao crunch de amplificador, com presets de fábrica.",
+      "notes": "Novo na 1.2.0: um só BB Driver com três sons; o BB Driver D e o D Alt saem da Loja.",
       "type": "free",
       "license": {
         "spdx": "LicenseRef-CrownFx-EULA",
         "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_BB-Driver_pt-BR.txt"
       },
       "redistribution": "allowed",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "download": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-2/BB-Driver-1.1.0-win64.zip",
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-3/BB-Driver-1.2.0-win64.zip",
         "hosts": [
           "github.com",
           "release-assets.githubusercontent.com",
           "objects.githubusercontent.com"
         ],
-        "sha256": "95a2513459cf6959b01fe89aa9a26b350fc92857a20577f38a45cef6fbd26646",
-        "size": 9171655,
+        "sha256": "b36808d3faaf6f20b57746e2948c4067869d47b4eb4aba5a1b8e45db4662b745",
+        "size": 9190210,
         "kind": "zip"
       },
       "install": {
@@ -48,7 +49,7 @@
           ".vst3",
           ".json"
         ],
-        "maxUnpackedBytes": 16560706
+        "maxUnpackedBytes": 16625346
       },
       "uninstall": {
         "method": "manifest"
@@ -59,132 +60,6 @@
         ],
         "names": [
           "BB Driver"
-        ],
-        "manufacturers": [
-          "CrownFx"
-        ]
-      },
-      "requires": {
-        "os": "windows",
-        "arch": "x64"
-      },
-      "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
-      "pageHosts": [
-        "github.com"
-      ]
-    },
-    {
-      "id": "crownfx-bb-driver-d",
-      "name": "BB Driver D",
-      "manufacturer": "CrownFx",
-      "category": "Drive",
-      "summary": "BB Driver D: versão de teste do som novo, circuito original de 1991.",
-      "notes": "Versão de teste: o som final do BB Driver ainda está sendo escolhido.",
-      "type": "free",
-      "license": {
-        "spdx": "LicenseRef-CrownFx-EULA",
-        "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_BB-Driver_pt-BR.txt"
-      },
-      "redistribution": "allowed",
-      "version": "1.1.0",
-      "download": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-2/BB-Driver-D-1.1.0-win64.zip",
-        "hosts": [
-          "github.com",
-          "release-assets.githubusercontent.com",
-          "objects.githubusercontent.com"
-        ],
-        "sha256": "57453ed456c3c7666b68eb1f6a3e7a712b37c7abebca223281372370878f170d",
-        "size": 9173361,
-        "kind": "zip"
-      },
-      "install": {
-        "kind": "zip-vst3",
-        "destination": "user-vst3",
-        "expect": [
-          {
-            "name": "BB Driver D.vst3",
-            "type": "dir"
-          }
-        ],
-        "allowedExtensions": [
-          ".vst3",
-          ".json"
-        ],
-        "maxUnpackedBytes": 16565833
-      },
-      "uninstall": {
-        "method": "manifest"
-      },
-      "detect": {
-        "moduleNames": [
-          "BB Driver D.vst3"
-        ],
-        "names": [
-          "BB Driver D"
-        ],
-        "manufacturers": [
-          "CrownFx"
-        ]
-      },
-      "requires": {
-        "os": "windows",
-        "arch": "x64"
-      },
-      "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
-      "pageHosts": [
-        "github.com"
-      ]
-    },
-    {
-      "id": "crownfx-bb-driver-d-alt",
-      "name": "BB Driver D Alt",
-      "manufacturer": "CrownFx",
-      "category": "Drive",
-      "summary": "BB Driver D Alt: versão de teste do som novo, com os valores alternativos de fábrica.",
-      "notes": "Versão de teste: o som final do BB Driver ainda está sendo escolhido.",
-      "type": "free",
-      "license": {
-        "spdx": "LicenseRef-CrownFx-EULA",
-        "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_BB-Driver_pt-BR.txt"
-      },
-      "redistribution": "allowed",
-      "version": "1.1.0",
-      "download": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-2/BB-Driver-D-Alt-1.1.0-win64.zip",
-        "hosts": [
-          "github.com",
-          "release-assets.githubusercontent.com",
-          "objects.githubusercontent.com"
-        ],
-        "sha256": "cf301ab34fdfa35563107d7bf74234edaa43132f32d47dc1c861e8c05a3e59cc",
-        "size": 9173399,
-        "kind": "zip"
-      },
-      "install": {
-        "kind": "zip-vst3",
-        "destination": "user-vst3",
-        "expect": [
-          {
-            "name": "BB Driver D Alt.vst3",
-            "type": "dir"
-          }
-        ],
-        "allowedExtensions": [
-          ".vst3",
-          ".json"
-        ],
-        "maxUnpackedBytes": 16565848
-      },
-      "uninstall": {
-        "method": "manifest"
-      },
-      "detect": {
-        "moduleNames": [
-          "BB Driver D Alt.vst3"
-        ],
-        "names": [
-          "BB Driver D Alt"
         ],
         "manufacturers": [
           "CrownFx"
@@ -214,14 +89,14 @@
       "redistribution": "allowed",
       "version": "0.2.0",
       "download": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-2/Deepwave-0.2.0-win64.zip",
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-3/Deepwave-0.2.0-win64.zip",
         "hosts": [
           "github.com",
           "release-assets.githubusercontent.com",
           "objects.githubusercontent.com"
         ],
-        "sha256": "f648e0b66a765e6c972a9d9154ff2245f560fc051cf0bb74134388695c902cc8",
-        "size": 22865845,
+        "sha256": "093d2c794e71492644e012f512c97475d7fcc9a63911b62d169f63ea06d43e08",
+        "size": 22865847,
         "kind": "zip"
       },
       "install": {
