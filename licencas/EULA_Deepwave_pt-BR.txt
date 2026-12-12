@@ -1,1 +1,28 @@
+CONTRATO DE LICENÇA DE USO - Deepwave
+CrownFx
+
+Leia com atenção antes de instalar. Ao instalar ou usar o Deepwave você concorda com os termos abaixo.
+
+1. LICENÇA
+A CrownFx concede a você uma licença pessoal, não exclusiva e intransferível para instalar e usar o Deepwave (plugin VST3 e aplicativo autônomo) em quantos computadores seus você precisar, para criar, gravar, mixar e produzir áudio, inclusive para fins comerciais. O áudio que você produz com o Deepwave é seu.
+
+2. O QUE NÃO É PERMITIDO
+a) Redistribuir, vender, alugar ou compartilhar o instalador ou os arquivos do Deepwave;
+b) Fazer engenharia reversa, descompilar ou modificar o software, exceto quando a lei permitir expressamente;
+c) Remover avisos de direitos autorais.
+
+3. PROPRIEDADE
+O Deepwave, sua interface, imagens e algoritmos são propriedade da CrownFx. Nenhum direito é transferido a você além dos descritos aqui.
+
+4. MARCAS
+O Deepwave é um produto independente da CrownFx. Nomes de terceiros (como BOSS e Roland) são marcas de seus respectivos donos e não indicam afiliação, patrocínio ou endosso.
+
+5. GARANTIA E RESPONSABILIDADE
+O software é fornecido "como está", sem garantia de qualquer tipo. Em nenhuma hipótese a CrownFx responde por perda de dados, de gravações ou por danos a equipamentos de áudio decorrentes do uso. Ajuste o volume do seu sistema antes de usar.
+
+6. ENCERRAMENTO
+A licença termina automaticamente se você violar estes termos. Nesse caso, desinstale o software e apague todas as cópias.
+
+7. SOFTWARE DE TERCEIROS
+O Deepwave foi criado com o framework JUCE (juce.com). As fontes Inter e Michroma usadas na interface são distribuídas sob a licença SIL Open Font License 1.1.
 
