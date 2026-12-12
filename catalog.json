@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 4,
-  "issuedAt": "2026-12-12T17:50:00Z",
-  "expiresAt": "2027-06-10T17:50:00Z",
+  "sequence": 5,
+  "issuedAt": "2026-12-12T18:11:10Z",
+  "expiresAt": "2027-06-10T18:11:10Z",
   "minAppVersion": "5.0.0",
   "allowedHosts": [
     "github.com",
@@ -26,14 +26,14 @@
       "redistribution": "allowed",
       "version": "1.2.0",
       "download": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-3/BB-Driver-1.2.0-win64.zip",
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-4/BB-Driver-1.2.0-win64.zip",
         "hosts": [
           "github.com",
           "release-assets.githubusercontent.com",
           "objects.githubusercontent.com"
         ],
-        "sha256": "b36808d3faaf6f20b57746e2948c4067869d47b4eb4aba5a1b8e45db4662b745",
-        "size": 9190210,
+        "sha256": "c5ac63b93ac690ae7a307ac0c38c5a0cc616bb950268cb63f8df4f47225bf9b4",
+        "size": 9190211,
         "kind": "zip"
       },
       "install": {
@@ -80,23 +80,23 @@
       "manufacturer": "CrownFx",
       "category": "Modulação",
       "summary": "Chorus analógico de pedal em duas versões: o circuito original e a placa modificada.",
-      "notes": "Novo na 0.2.0: pedal de pisar preto encaixado na placa e imagens mais nítidas (3x, fundo sem compressão).",
+      "notes": "Novo na 0.2.1: presets de fábrica com nomes finais.",
       "type": "free",
       "license": {
         "spdx": "LicenseRef-CrownFx-EULA",
         "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Deepwave_pt-BR.txt"
       },
       "redistribution": "allowed",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "download": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-3/Deepwave-0.2.0-win64.zip",
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-4/Deepwave-0.2.1-win64.zip",
         "hosts": [
           "github.com",
           "release-assets.githubusercontent.com",
           "objects.githubusercontent.com"
         ],
-        "sha256": "093d2c794e71492644e012f512c97475d7fcc9a63911b62d169f63ea06d43e08",
-        "size": 22865847,
+        "sha256": "203aae79c3039a11e106e1fb6b6e0960d7aba898d7b760e43718d988bab3d2d2",
+        "size": 22865811,
         "kind": "zip"
       },
       "install": {
