@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 1,
-  "issuedAt": "2026-12-12T02:54:34Z",
-  "expiresAt": "2027-06-10T02:54:34Z",
+  "sequence": 2,
+  "issuedAt": "2026-12-12T04:19:40Z",
+  "expiresAt": "2027-06-10T04:19:40Z",
   "minAppVersion": "5.0.0",
   "allowedHosts": [
     "github.com",
@@ -25,14 +25,14 @@
       "redistribution": "allowed",
       "version": "1.1.0",
       "download": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-1/BB-Driver-1.1.0-win64.zip",
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-2/BB-Driver-1.1.0-win64.zip",
         "hosts": [
           "github.com",
           "release-assets.githubusercontent.com",
           "objects.githubusercontent.com"
         ],
-        "sha256": "1811df7991fbf8ba91531b44bf51195d29452154a2bdbcb8cd93ca9b13f60784",
-        "size": 8128231,
+        "sha256": "95a2513459cf6959b01fe89aa9a26b350fc92857a20577f38a45cef6fbd26646",
+        "size": 9171655,
         "kind": "zip"
       },
       "install": {
@@ -48,7 +48,7 @@
           ".vst3",
           ".json"
         ],
-        "maxUnpackedBytes": 13447106
+        "maxUnpackedBytes": 16560706
       },
       "uninstall": {
         "method": "manifest"
@@ -88,14 +88,14 @@
       "redistribution": "allowed",
       "version": "1.1.0",
       "download": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-1/BB-Driver-D-1.1.0-win64.zip",
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-2/BB-Driver-D-1.1.0-win64.zip",
         "hosts": [
           "github.com",
           "release-assets.githubusercontent.com",
           "objects.githubusercontent.com"
         ],
-        "sha256": "5e61fa816313eb1753d74eccbb7e857bf6e38abf5705ec46dda5ab8b7f808567",
-        "size": 8128983,
+        "sha256": "57453ed456c3c7666b68eb1f6a3e7a712b37c7abebca223281372370878f170d",
+        "size": 9173361,
         "kind": "zip"
       },
       "install": {
@@ -111,7 +111,7 @@
           ".vst3",
           ".json"
         ],
-        "maxUnpackedBytes": 13450313
+        "maxUnpackedBytes": 16565833
       },
       "uninstall": {
         "method": "manifest"
@@ -151,14 +151,14 @@
       "redistribution": "allowed",
       "version": "1.1.0",
       "download": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-1/BB-Driver-D-Alt-1.1.0-win64.zip",
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-2/BB-Driver-D-Alt-1.1.0-win64.zip",
         "hosts": [
           "github.com",
           "release-assets.githubusercontent.com",
           "objects.githubusercontent.com"
         ],
-        "sha256": "afdcf6e7520ade255dbdcc2d34d88f095cf2bc3ac64a06bc27f19fba02971e89",
-        "size": 8129010,
+        "sha256": "cf301ab34fdfa35563107d7bf74234edaa43132f32d47dc1c861e8c05a3e59cc",
+        "size": 9173399,
         "kind": "zip"
       },
       "install": {
@@ -174,7 +174,7 @@
           ".vst3",
           ".json"
         ],
-        "maxUnpackedBytes": 13450328
+        "maxUnpackedBytes": 16565848
       },
       "uninstall": {
         "method": "manifest"
@@ -205,22 +205,23 @@
       "manufacturer": "CrownFx",
       "category": "Modulação",
       "summary": "Chorus analógico de pedal em duas versões: o circuito original e a placa modificada.",
+      "notes": "Novo na 0.2.0: pedal de pisar preto encaixado na placa e imagens mais nítidas (3x, fundo sem compressão).",
       "type": "free",
       "license": {
         "spdx": "LicenseRef-CrownFx-EULA",
         "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Deepwave_pt-BR.txt"
       },
       "redistribution": "allowed",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "download": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-1/Deepwave-0.1.0-win64.zip",
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-2/Deepwave-0.2.0-win64.zip",
         "hosts": [
           "github.com",
           "release-assets.githubusercontent.com",
           "objects.githubusercontent.com"
         ],
-        "sha256": "4397829335b572f417fa03d31e0161f106aac1c7c4e0f481037e604a0c93d388",
-        "size": 9981839,
+        "sha256": "f648e0b66a765e6c972a9d9154ff2245f560fc051cf0bb74134388695c902cc8",
+        "size": 22865845,
         "kind": "zip"
       },
       "install": {
@@ -236,7 +237,7 @@
           ".vst3",
           ".json"
         ],
-        "maxUnpackedBytes": 15337662
+        "maxUnpackedBytes": 32704702
       },
       "uninstall": {
         "method": "manifest"
