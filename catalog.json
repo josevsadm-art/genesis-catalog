@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 14,
-  "issuedAt": "2026-12-13T14:31:40Z",
-  "expiresAt": "2027-06-11T14:31:40Z",
+  "sequence": 15,
+  "issuedAt": "2026-12-13T16:26:01Z",
+  "expiresAt": "2027-06-11T16:26:01Z",
   "minAppVersion": "5.0.0",
   "allowedHosts": [
     "github.com",
@@ -138,69 +138,6 @@
       ]
     },
     {
-      "id": "crownfx-echolyre",
-      "name": "Echolyre",
-      "manufacturer": "CrownFx",
-      "category": "Delay",
-      "summary": "Delay com o som da plataforma FV-1: três modos (Mod, Tape e Space), cabeças em razões pitagóricas e Sync com a DAW.",
-      "notes": "Novo na 0.1.1: escala do Sync mais legível, sem nomes colados, e a figura escolhida ao lado do BPM.",
-      "type": "free",
-      "license": {
-        "spdx": "LicenseRef-CrownFx-EULA",
-        "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Echolyre_pt-BR.txt"
-      },
-      "redistribution": "allowed",
-      "version": "0.1.1",
-      "download": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-6/Echolyre-0.1.1-win64.zip",
-        "hosts": [
-          "github.com",
-          "release-assets.githubusercontent.com",
-          "objects.githubusercontent.com"
-        ],
-        "sha256": "dddbfd911f195a3d1032ec20d781286c7ed5a800eb88d1b3141874d3a3764e1c",
-        "size": 42575917,
-        "kind": "zip"
-      },
-      "install": {
-        "kind": "zip-vst3",
-        "destination": "user-vst3",
-        "expect": [
-          {
-            "name": "Echolyre.vst3",
-            "type": "dir"
-          }
-        ],
-        "allowedExtensions": [
-          ".vst3",
-          ".json"
-        ],
-        "maxUnpackedBytes": 55856690
-      },
-      "uninstall": {
-        "method": "manifest"
-      },
-      "detect": {
-        "moduleNames": [
-          "Echolyre.vst3"
-        ],
-        "names": [
-          "Echolyre"
-        ],
-        "manufacturers": [
-          "CrownFx"
-        ]
-      },
-      "requires": {
-        "os": "windows",
-        "arch": "x64"
-      },
-      "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
-      "pageHosts": [
-        "github.com"
-      ]
-    },
-    {
       "id": "crownfx-drive-gt",
       "name": "Drive GT",
       "manufacturer": "CrownFx",
@@ -249,69 +186,6 @@
         ],
         "names": [
           "Drive GT"
-        ],
-        "manufacturers": [
-          "CrownFx"
-        ]
-      },
-      "requires": {
-        "os": "windows",
-        "arch": "x64"
-      },
-      "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
-      "pageHosts": [
-        "github.com"
-      ]
-    },
-    {
-      "id": "crownfx-codex-d",
-      "name": "Codex D",
-      "manufacturer": "CrownFx",
-      "category": "Delay",
-      "summary": "Delay multimodo estéreo: 12 modos (Clean, Cloud, Shimmer, Reverse, Tape, BBD...), CTL com Hold/Warp/Twist e Sync com a DAW.",
-      "notes": "Primeira versão: tambor de modos, tempo nas bolas de cristal, lâmpadas que acendem a cada repetição e 13 presets de fábrica.",
-      "type": "free",
-      "license": {
-        "spdx": "LicenseRef-CrownFx-EULA",
-        "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Codex-D_pt-BR.txt"
-      },
-      "redistribution": "allowed",
-      "version": "1.0.0",
-      "download": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-9/Codex-D-1.0.0-win64.zip",
-        "hosts": [
-          "github.com",
-          "release-assets.githubusercontent.com",
-          "objects.githubusercontent.com"
-        ],
-        "sha256": "08d76f5360415958d3951d84b70d6e2f0344fa3c8affa4f43bdfa834673bf0b9",
-        "size": 72876763,
-        "kind": "zip"
-      },
-      "install": {
-        "kind": "zip-vst3",
-        "destination": "user-vst3",
-        "expect": [
-          {
-            "name": "Codex D.vst3",
-            "type": "dir"
-          }
-        ],
-        "allowedExtensions": [
-          ".vst3",
-          ".json"
-        ],
-        "maxUnpackedBytes": 200000000
-      },
-      "uninstall": {
-        "method": "manifest"
-      },
-      "detect": {
-        "moduleNames": [
-          "Codex D.vst3"
-        ],
-        "names": [
-          "Codex D"
         ],
         "manufacturers": [
           "CrownFx"
@@ -564,6 +438,132 @@
         ],
         "names": [
           "Lamina"
+        ],
+        "manufacturers": [
+          "CrownFx"
+        ]
+      },
+      "requires": {
+        "os": "windows",
+        "arch": "x64"
+      },
+      "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
+      "pageHosts": [
+        "github.com"
+      ]
+    },
+    {
+      "id": "crownfx-echolyre",
+      "name": "Echolyre",
+      "manufacturer": "CrownFx",
+      "category": "Delay",
+      "summary": "Delay com o som da plataforma FV-1: três modos (Mod, Tape e Space), cabeças em razões pitagóricas e Sync com a DAW.",
+      "notes": "Novo na 0.1.2: girar Parameter e Feedback não estala mais e o modo Tape chia bem menos do meio-dia para frente.",
+      "type": "free",
+      "license": {
+        "spdx": "LicenseRef-CrownFx-EULA",
+        "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Echolyre_pt-BR.txt"
+      },
+      "redistribution": "allowed",
+      "version": "0.1.2",
+      "download": {
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-14/Echolyre-0.1.2-win64.zip",
+        "hosts": [
+          "github.com",
+          "release-assets.githubusercontent.com",
+          "objects.githubusercontent.com"
+        ],
+        "sha256": "fac9bc10a9f336169f71ba15e3c308134077d95d75891aac11f000abf2cfb19e",
+        "size": 42576658,
+        "kind": "zip"
+      },
+      "install": {
+        "kind": "zip-vst3",
+        "destination": "user-vst3",
+        "expect": [
+          {
+            "name": "Echolyre.vst3",
+            "type": "dir"
+          }
+        ],
+        "allowedExtensions": [
+          ".vst3",
+          ".json"
+        ],
+        "maxUnpackedBytes": 200000000
+      },
+      "uninstall": {
+        "method": "manifest"
+      },
+      "detect": {
+        "moduleNames": [
+          "Echolyre.vst3"
+        ],
+        "names": [
+          "Echolyre"
+        ],
+        "manufacturers": [
+          "CrownFx"
+        ]
+      },
+      "requires": {
+        "os": "windows",
+        "arch": "x64"
+      },
+      "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
+      "pageHosts": [
+        "github.com"
+      ]
+    },
+    {
+      "id": "crownfx-codex-d",
+      "name": "Codex D",
+      "manufacturer": "CrownFx",
+      "category": "Delay",
+      "summary": "Delay multimodo estéreo: 12 modos (Clean, Cloud, Shimmer, Reverse, Tape, BBD...), CTL com Hold/Warp/Twist e Sync com a DAW.",
+      "notes": "Novo na 1.0.1: sem estalos ao girar os knobs; TAPE e LO-FI sem chiado e sem repetições corrompidas.",
+      "type": "free",
+      "license": {
+        "spdx": "LicenseRef-CrownFx-EULA",
+        "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Codex-D_pt-BR.txt"
+      },
+      "redistribution": "allowed",
+      "version": "1.0.1",
+      "download": {
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-14/Codex-D-1.0.1-win64.zip",
+        "hosts": [
+          "github.com",
+          "release-assets.githubusercontent.com",
+          "objects.githubusercontent.com"
+        ],
+        "sha256": "42246386f1da5dccf1e2b3d6724fd6e815d77c0acbbdb11a5e34f4d7aafbb815",
+        "size": 72035105,
+        "kind": "zip"
+      },
+      "install": {
+        "kind": "zip-vst3",
+        "destination": "user-vst3",
+        "expect": [
+          {
+            "name": "Codex D.vst3",
+            "type": "dir"
+          }
+        ],
+        "allowedExtensions": [
+          ".vst3",
+          ".json"
+        ],
+        "maxUnpackedBytes": 200000000
+      },
+      "uninstall": {
+        "method": "manifest"
+      },
+      "detect": {
+        "moduleNames": [
+          "Codex D.vst3"
+        ],
+        "names": [
+          "Codex D"
         ],
         "manufacturers": [
           "CrownFx"
