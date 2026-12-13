@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 9,
-  "issuedAt": "2026-12-13T02:23:08Z",
-  "expiresAt": "2027-06-11T02:23:08Z",
+  "sequence": 10,
+  "issuedAt": "2026-12-13T03:00:51Z",
+  "expiresAt": "2027-06-11T03:00:51Z",
   "minAppVersion": "5.0.0",
   "allowedHosts": [
     "github.com",
@@ -249,6 +249,69 @@
         ],
         "names": [
           "Drive GT"
+        ],
+        "manufacturers": [
+          "CrownFx"
+        ]
+      },
+      "requires": {
+        "os": "windows",
+        "arch": "x64"
+      },
+      "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
+      "pageHosts": [
+        "github.com"
+      ]
+    },
+    {
+      "id": "crownfx-codex-d",
+      "name": "Codex D",
+      "manufacturer": "CrownFx",
+      "category": "Delay",
+      "summary": "Delay multimodo estéreo: 12 modos (Clean, Cloud, Shimmer, Reverse, Tape, BBD...), CTL com Hold/Warp/Twist e Sync com a DAW.",
+      "notes": "Primeira versão: tambor de modos, tempo nas bolas de cristal, lâmpadas que acendem a cada repetição e 13 presets de fábrica.",
+      "type": "free",
+      "license": {
+        "spdx": "LicenseRef-CrownFx-EULA",
+        "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Codex-D_pt-BR.txt"
+      },
+      "redistribution": "allowed",
+      "version": "1.0.0",
+      "download": {
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-9/Codex-D-1.0.0-win64.zip",
+        "hosts": [
+          "github.com",
+          "release-assets.githubusercontent.com",
+          "objects.githubusercontent.com"
+        ],
+        "sha256": "08d76f5360415958d3951d84b70d6e2f0344fa3c8affa4f43bdfa834673bf0b9",
+        "size": 72876763,
+        "kind": "zip"
+      },
+      "install": {
+        "kind": "zip-vst3",
+        "destination": "user-vst3",
+        "expect": [
+          {
+            "name": "Codex D.vst3",
+            "type": "dir"
+          }
+        ],
+        "allowedExtensions": [
+          ".vst3",
+          ".json"
+        ],
+        "maxUnpackedBytes": 200000000
+      },
+      "uninstall": {
+        "method": "manifest"
+      },
+      "detect": {
+        "moduleNames": [
+          "Codex D.vst3"
+        ],
+        "names": [
+          "Codex D"
         ],
         "manufacturers": [
           "CrownFx"
