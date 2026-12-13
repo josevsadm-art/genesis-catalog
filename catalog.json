@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 6,
-  "issuedAt": "2026-12-12T23:52:14Z",
-  "expiresAt": "2027-06-10T23:52:14Z",
+  "sequence": 7,
+  "issuedAt": "2026-12-13T00:42:37Z",
+  "expiresAt": "2027-06-11T00:42:37Z",
   "minAppVersion": "5.0.0",
   "allowedHosts": [
     "github.com",
@@ -143,23 +143,23 @@
       "manufacturer": "CrownFx",
       "category": "Delay",
       "summary": "Delay com o som da plataforma FV-1: três modos (Mod, Tape e Space), cabeças em razões pitagóricas e Sync com a DAW.",
-      "notes": "Primeira versão: tempo calibrado pelo pedal real (até 975 ms), 8 presets e página Vitrine com as repetições acendendo no piso.",
+      "notes": "Novo na 0.1.1: escala do Sync mais legível, sem nomes colados, e a figura escolhida ao lado do BPM.",
       "type": "free",
       "license": {
         "spdx": "LicenseRef-CrownFx-EULA",
         "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Echolyre_pt-BR.txt"
       },
       "redistribution": "allowed",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "download": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-5/Echolyre-0.1.0-win64.zip",
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-6/Echolyre-0.1.1-win64.zip",
         "hosts": [
           "github.com",
           "release-assets.githubusercontent.com",
           "objects.githubusercontent.com"
         ],
-        "sha256": "6d86d98800e174113c1ba42afcdf1ea91aef8a7a86a112c2dab8eea14b18e3b7",
-        "size": 42572648,
+        "sha256": "dddbfd911f195a3d1032ec20d781286c7ed5a800eb88d1b3141874d3a3764e1c",
+        "size": 42575917,
         "kind": "zip"
       },
       "install": {
@@ -175,7 +175,7 @@
           ".vst3",
           ".json"
         ],
-        "maxUnpackedBytes": 55847730
+        "maxUnpackedBytes": 55856690
       },
       "uninstall": {
         "method": "manifest"
