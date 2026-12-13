@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 12,
-  "issuedAt": "2026-12-13T12:18:46Z",
-  "expiresAt": "2027-06-11T12:18:46Z",
+  "sequence": 13,
+  "issuedAt": "2026-12-13T14:05:55Z",
+  "expiresAt": "2027-06-11T14:05:55Z",
   "minAppVersion": "5.0.0",
   "allowedHosts": [
     "github.com",
@@ -438,6 +438,69 @@
         ],
         "names": [
           "Neon Tide"
+        ],
+        "manufacturers": [
+          "CrownFx"
+        ]
+      },
+      "requires": {
+        "os": "windows",
+        "arch": "x64"
+      },
+      "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
+      "pageHosts": [
+        "github.com"
+      ]
+    },
+    {
+      "id": "crownfx-flatline",
+      "name": "Flatline",
+      "manufacturer": "CrownFx",
+      "category": "Dinâmica",
+      "summary": "Compressor de pedal com OTA em três circuitos: Script (CA3080), Gray (versão cinza) e Reissue (LM13700), com Attack e Blend.",
+      "notes": "Primeira versão: circuito simulado (comparado ao SPICE), medidor de agulha da redução de ganho e 8 presets de fábrica.",
+      "type": "free",
+      "license": {
+        "spdx": "LicenseRef-CrownFx-EULA",
+        "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Flatline_pt-BR.txt"
+      },
+      "redistribution": "allowed",
+      "version": "1.0.0",
+      "download": {
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-12/Flatline-1.0.0-win64.zip",
+        "hosts": [
+          "github.com",
+          "release-assets.githubusercontent.com",
+          "objects.githubusercontent.com"
+        ],
+        "sha256": "517127718593a585090a392d83d14cfd0b4d88bedf2c81506eaeef9b61b02e3b",
+        "size": 35577346,
+        "kind": "zip"
+      },
+      "install": {
+        "kind": "zip-vst3",
+        "destination": "user-vst3",
+        "expect": [
+          {
+            "name": "Flatline.vst3",
+            "type": "dir"
+          }
+        ],
+        "allowedExtensions": [
+          ".vst3",
+          ".json"
+        ],
+        "maxUnpackedBytes": 200000000
+      },
+      "uninstall": {
+        "method": "manifest"
+      },
+      "detect": {
+        "moduleNames": [
+          "Flatline.vst3"
+        ],
+        "names": [
+          "Flatline"
         ],
         "manufacturers": [
           "CrownFx"
