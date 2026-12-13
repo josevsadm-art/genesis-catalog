@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 13,
-  "issuedAt": "2026-12-13T14:05:55Z",
-  "expiresAt": "2027-06-11T14:05:55Z",
+  "sequence": 14,
+  "issuedAt": "2026-12-13T14:31:40Z",
+  "expiresAt": "2027-06-11T14:31:40Z",
   "minAppVersion": "5.0.0",
   "allowedHosts": [
     "github.com",
@@ -501,6 +501,69 @@
         ],
         "names": [
           "Flatline"
+        ],
+        "manufacturers": [
+          "CrownFx"
+        ]
+      },
+      "requires": {
+        "os": "windows",
+        "arch": "x64"
+      },
+      "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
+      "pageHosts": [
+        "github.com"
+      ]
+    },
+    {
+      "id": "crownfx-lamina",
+      "name": "Lamina",
+      "manufacturer": "CrownFx",
+      "category": "Reverb",
+      "summary": "Reverb em dois modos: Plate, com o decaimento da placa de aço de estúdio, e Hall, com as reflexões de uma sala de concerto.",
+      "notes": "Primeira versão: Plate e Hall medidos contra os tempos de reverberação publicados, interface animada e 8 presets de fábrica.",
+      "type": "free",
+      "license": {
+        "spdx": "LicenseRef-CrownFx-EULA",
+        "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Lamina_pt-BR.txt"
+      },
+      "redistribution": "allowed",
+      "version": "1.0.0",
+      "download": {
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-13/Lamina-1.0.0-win64.zip",
+        "hosts": [
+          "github.com",
+          "release-assets.githubusercontent.com",
+          "objects.githubusercontent.com"
+        ],
+        "sha256": "c69da7e4f468789c70d24bb706e0072dd49ac59918c39cd7fb4ffe640804ad35",
+        "size": 51817579,
+        "kind": "zip"
+      },
+      "install": {
+        "kind": "zip-vst3",
+        "destination": "user-vst3",
+        "expect": [
+          {
+            "name": "Lamina.vst3",
+            "type": "dir"
+          }
+        ],
+        "allowedExtensions": [
+          ".vst3",
+          ".json"
+        ],
+        "maxUnpackedBytes": 200000000
+      },
+      "uninstall": {
+        "method": "manifest"
+      },
+      "detect": {
+        "moduleNames": [
+          "Lamina.vst3"
+        ],
+        "names": [
+          "Lamina"
         ],
         "manufacturers": [
           "CrownFx"
