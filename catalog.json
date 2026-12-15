@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 16,
-  "issuedAt": "2026-12-15T21:15:58Z",
-  "expiresAt": "2027-06-13T21:15:58Z",
+  "sequence": 17,
+  "issuedAt": "2026-12-15T21:27:20Z",
+  "expiresAt": "2027-06-13T21:27:20Z",
   "minAppVersion": "5.0.0",
   "allowedHosts": [
     "github.com",
@@ -143,23 +143,23 @@
       "manufacturer": "CrownFx",
       "category": "Drive",
       "summary": "Overdrive com o circuito do pedal verde clássico: versões 808, 9, 10 e HW, modos Normal, +, Hot e Turbo.",
-      "notes": "Primeira versão: circuito modelado peça a peça (op-amp e diodos de cada época), sobreamostragem 2x/4x e 8 presets de fábrica.",
+      "notes": "1.0.2: com o pedal desligado o som estéreo passa intacto (L e R separados). Ligado, o pedal continua mono, como o original.",
       "type": "free",
       "license": {
         "spdx": "LicenseRef-CrownFx-EULA",
         "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Drive-GT_pt-BR.txt"
       },
       "redistribution": "allowed",
-      "version": "1.0.0",
+      "version": "1.0.2",
       "download": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-7/Drive-GT-1.0.0-win64.zip",
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-16/Drive-GT-1.0.2-win64.zip",
         "hosts": [
           "github.com",
           "release-assets.githubusercontent.com",
           "objects.githubusercontent.com"
         ],
-        "sha256": "066d6e29465009e52738d2d0625512f1b923711ae429d0a429ac94df9b7b8cb2",
-        "size": 35493210,
+        "sha256": "02d0fea32526612a691321be2c7a0d0916c6bc13e49a84c3a2679e80b67d4835",
+        "size": 43601921,
         "kind": "zip"
       },
       "install": {
