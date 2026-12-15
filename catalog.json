@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 15,
-  "issuedAt": "2026-12-13T16:26:01Z",
-  "expiresAt": "2027-06-11T16:26:01Z",
+  "sequence": 16,
+  "issuedAt": "2026-12-15T21:15:58Z",
+  "expiresAt": "2027-06-13T21:15:58Z",
   "minAppVersion": "5.0.0",
   "allowedHosts": [
     "github.com",
@@ -458,23 +458,23 @@
       "manufacturer": "CrownFx",
       "category": "Delay",
       "summary": "Delay com o som da plataforma FV-1: três modos (Mod, Tape e Space), cabeças em razões pitagóricas e Sync com a DAW.",
-      "notes": "Novo na 0.1.2: girar Parameter e Feedback não estala mais e o modo Tape chia bem menos do meio-dia para frente.",
+      "notes": "Echolyre 0.1.4: mantém o estéreo da cadeia (no bypass L e R passam intactos), com as animações e o Tape com menos chiado.",
       "type": "free",
       "license": {
         "spdx": "LicenseRef-CrownFx-EULA",
         "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Echolyre_pt-BR.txt"
       },
       "redistribution": "allowed",
-      "version": "0.1.2",
+      "version": "0.1.4",
       "download": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-14/Echolyre-0.1.2-win64.zip",
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-15/Echolyre-0.1.4-win64.zip",
         "hosts": [
           "github.com",
           "release-assets.githubusercontent.com",
           "objects.githubusercontent.com"
         ],
-        "sha256": "fac9bc10a9f336169f71ba15e3c308134077d95d75891aac11f000abf2cfb19e",
-        "size": 42576658,
+        "sha256": "224005601676fa05ae80417b255255988f4bb58e59a8e04eebb7701fc0602fdf",
+        "size": 47753692,
         "kind": "zip"
       },
       "install": {
@@ -490,7 +490,7 @@
           ".vst3",
           ".json"
         ],
-        "maxUnpackedBytes": 200000000
+        "maxUnpackedBytes": 62342450
       },
       "uninstall": {
         "method": "manifest"
