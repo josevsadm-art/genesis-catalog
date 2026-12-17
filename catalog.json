@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 26,
-  "issuedAt": "2026-12-17T04:34:04Z",
-  "expiresAt": "2027-06-15T04:34:04Z",
+  "sequence": 27,
+  "issuedAt": "2026-12-17T05:26:42Z",
+  "expiresAt": "2027-06-15T05:26:42Z",
   "minAppVersion": "5.0.0",
   "allowedHosts": [
     "github.com",
@@ -516,69 +516,6 @@
       ]
     },
     {
-      "id": "crownfx-ratchet",
-      "name": "Ratchet",
-      "manufacturer": "CrownFx",
-      "category": "Drive",
-      "summary": "Distorção com o circuito do pedal de 1979 com LM308: versões Classic, Turbo (LEDs), Germ (germânio) e Modern, e chave Ruetz.",
-      "notes": "Primeira versão: circuito simulado (op-amp com slew, diodos e JFET comparados ao SPICE), sobreamostragem 2x/4x, controles animados e 8 presets de fábrica.",
-      "type": "free",
-      "license": {
-        "spdx": "LicenseRef-CrownFx-EULA",
-        "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Ratchet_pt-BR.txt"
-      },
-      "redistribution": "allowed",
-      "version": "1.0.1",
-      "download": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-23/Ratchet-1.0.1-win64.zip",
-        "hosts": [
-          "github.com",
-          "release-assets.githubusercontent.com",
-          "objects.githubusercontent.com"
-        ],
-        "sha256": "2f1cf71ab0c62ee381e4255bab3bfbfb176772048beaf578f090201323762050",
-        "size": 17102590,
-        "kind": "zip"
-      },
-      "install": {
-        "kind": "zip-vst3",
-        "destination": "user-vst3",
-        "expect": [
-          {
-            "name": "Ratchet.vst3",
-            "type": "dir"
-          }
-        ],
-        "allowedExtensions": [
-          ".vst3",
-          ".json"
-        ],
-        "maxUnpackedBytes": 200000000
-      },
-      "uninstall": {
-        "method": "manifest"
-      },
-      "detect": {
-        "moduleNames": [
-          "Ratchet.vst3"
-        ],
-        "names": [
-          "Ratchet"
-        ],
-        "manufacturers": [
-          "CrownFx"
-        ]
-      },
-      "requires": {
-        "os": "windows",
-        "arch": "x64"
-      },
-      "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
-      "pageHosts": [
-        "github.com"
-      ]
-    },
-    {
       "id": "crownfx-drive-gt",
       "name": "Drive GT",
       "manufacturer": "CrownFx",
@@ -627,6 +564,69 @@
         ],
         "names": [
           "Drive GT"
+        ],
+        "manufacturers": [
+          "CrownFx"
+        ]
+      },
+      "requires": {
+        "os": "windows",
+        "arch": "x64"
+      },
+      "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
+      "pageHosts": [
+        "github.com"
+      ]
+    },
+    {
+      "id": "crownfx-ratchet",
+      "name": "Ratchet",
+      "manufacturer": "CrownFx",
+      "category": "Drive",
+      "summary": "Distorção com o circuito do pedal de 1979 com LM308: versões Classic, Turbo (LEDs), Germ (germânio) e Modern, e chave Ruetz.",
+      "notes": "Primeira versão: circuito simulado (op-amp com slew, diodos e JFET comparados ao SPICE), sobreamostragem 2x/4x, controles animados e 8 presets de fábrica.",
+      "type": "free",
+      "license": {
+        "spdx": "LicenseRef-CrownFx-EULA",
+        "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Ratchet_pt-BR.txt"
+      },
+      "redistribution": "allowed",
+      "version": "1.0.3",
+      "download": {
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-26/Ratchet-1.0.3-win64.zip",
+        "hosts": [
+          "github.com",
+          "release-assets.githubusercontent.com",
+          "objects.githubusercontent.com"
+        ],
+        "sha256": "8836fec3386fbadc9e879d22c66fff4aac0039cb83b0566d1c23ac40b5aa2169",
+        "size": 17104081,
+        "kind": "zip"
+      },
+      "install": {
+        "kind": "zip-vst3",
+        "destination": "user-vst3",
+        "expect": [
+          {
+            "name": "Ratchet.vst3",
+            "type": "dir"
+          }
+        ],
+        "allowedExtensions": [
+          ".vst3",
+          ".json"
+        ],
+        "maxUnpackedBytes": 200000000
+      },
+      "uninstall": {
+        "method": "manifest"
+      },
+      "detect": {
+        "moduleNames": [
+          "Ratchet.vst3"
+        ],
+        "names": [
+          "Ratchet"
         ],
         "manufacturers": [
           "CrownFx"
