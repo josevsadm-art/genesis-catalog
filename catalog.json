@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 25,
-  "issuedAt": "2026-12-16T23:32:36Z",
-  "expiresAt": "2027-06-14T23:32:36Z",
+  "sequence": 26,
+  "issuedAt": "2026-12-17T04:34:04Z",
+  "expiresAt": "2027-06-15T04:34:04Z",
   "minAppVersion": "5.0.0",
   "allowedHosts": [
     "github.com",
@@ -584,23 +584,23 @@
       "manufacturer": "CrownFx",
       "category": "Drive",
       "summary": "Overdrive do pedal verde clássico: versões 808, 9, 10 e HW, modos Normal, +, Hot e Turbo, booster Pre/Post e fonte 9/18 V.",
-      "notes": "1.1.0: som mais fiel aos pedais reais (assimetria dos diodos e curva do Tone medidas), booster de até +20 dB antes ou depois do drive com pedal próprio e LED âmbar, e fonte AUTO/9 V/18 V na faixa de baixo.",
+      "notes": "1.1.1: volta o som de overdrive do 1.0.2 (mais pegada, Tone como antes), com o booster de até +20 dB antes ou depois do drive e a fonte AUTO/9 V/18 V",
       "type": "free",
       "license": {
         "spdx": "LicenseRef-CrownFx-EULA",
         "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Drive-GT_pt-BR.txt"
       },
       "redistribution": "allowed",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "download": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-24/Drive-GT-1.1.0-win64.zip",
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-25/Drive-GT-1.1.1-win64.zip",
         "hosts": [
           "github.com",
           "release-assets.githubusercontent.com",
           "objects.githubusercontent.com"
         ],
-        "sha256": "4105ad6e3c26400293920527855695465bc24c3f2c0083c3e83b363a38d2310d",
-        "size": 52497134,
+        "sha256": "6b0eb64172aa6ad28e824455d25219badd698ab5819a9ef1ab7e3dcb021bf7b4",
+        "size": 52496703,
         "kind": "zip"
       },
       "install": {
