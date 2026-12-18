@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 28,
-  "issuedAt": "2026-12-17T19:00:46Z",
-  "expiresAt": "2027-06-15T19:00:46Z",
+  "sequence": 29,
+  "issuedAt": "2026-12-18T11:37:25Z",
+  "expiresAt": "2027-06-16T11:37:25Z",
   "minAppVersion": "5.0.0",
   "allowedHosts": [
     "github.com",
@@ -584,23 +584,23 @@
       "manufacturer": "CrownFx",
       "category": "Delay",
       "summary": "Delay multimodo estéreo: 12 modos (Clean, Cloud, Shimmer, Reverse, Tape, BBD...), CTL com Hold/Warp/Twist e Sync com a DAW.",
-      "notes": "Novo na 1.4.0: FEEDBACK, LEVEL e TIME recalibrados, TAPE com tipo novo de cabeça única, SHIMMER em lençol contínuo, STANDARD limpo até PARAM 50 e página GLOBAL no EDIT (DIRECT LEVEL, HI/LO DAMP, MOD RATE, DUCK). Projetos antigos podem soar diferentes.",
+      "notes": "Novo na 1.5.0: frente com os 5 knobs do pedal; o PARAM de cada modo vai para o EDIT com o nome e a escala do pedal, sem saltos; figuras do SYNC do pedal; TONE de -50 a +50; MOD no REVERSE; lâmpadas e LEDs corrigidos. Projetos antigos podem soar diferentes.",
       "type": "free",
       "license": {
         "spdx": "LicenseRef-CrownFx-EULA",
         "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Codex-D_pt-BR.txt"
       },
       "redistribution": "allowed",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "download": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-27/Codex-D-1.4.0-win64.zip",
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-28/Codex-D-1.5.0-win64.zip",
         "hosts": [
           "github.com",
           "release-assets.githubusercontent.com",
           "objects.githubusercontent.com"
         ],
-        "sha256": "32246afeaea112fb531cb8d97b45615e35dc7467e15064af4dbef502372aa26f",
-        "size": 76895679,
+        "sha256": "42a0906da732a7e8c3c1663a0ddaf4ba49dfd6153529d64acd6359a127c16452",
+        "size": 80097175,
         "kind": "zip"
       },
       "install": {
