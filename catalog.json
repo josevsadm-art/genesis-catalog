@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 31,
-  "issuedAt": "2026-12-18T16:01:01Z",
-  "expiresAt": "2027-06-16T16:01:01Z",
+  "sequence": 32,
+  "issuedAt": "2026-12-18T16:04:28Z",
+  "expiresAt": "2027-06-16T16:04:28Z",
   "minAppVersion": "5.0.0",
   "allowedHosts": [
     "github.com",
@@ -11,69 +11,6 @@
   ],
   "revoked": [],
   "entries": [
-    {
-      "id": "crownfx-bb-driver",
-      "name": "BB Driver",
-      "manufacturer": "CrownFx",
-      "category": "Drive",
-      "summary": "Overdrive britânico clássico com três sons (Medido, Circuito e Circuito escuro), do boost limpo ao crunch, com presets de fábrica.",
-      "notes": "Novo na 1.2.0: um só BB Driver com três sons; o BB Driver D e o D Alt saem da Loja.",
-      "type": "free",
-      "license": {
-        "spdx": "LicenseRef-CrownFx-EULA",
-        "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_BB-Driver_pt-BR.txt"
-      },
-      "redistribution": "allowed",
-      "version": "1.2.0",
-      "download": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-4/BB-Driver-1.2.0-win64.zip",
-        "hosts": [
-          "github.com",
-          "release-assets.githubusercontent.com",
-          "objects.githubusercontent.com"
-        ],
-        "sha256": "c5ac63b93ac690ae7a307ac0c38c5a0cc616bb950268cb63f8df4f47225bf9b4",
-        "size": 9190211,
-        "kind": "zip"
-      },
-      "install": {
-        "kind": "zip-vst3",
-        "destination": "user-vst3",
-        "expect": [
-          {
-            "name": "BB Driver.vst3",
-            "type": "dir"
-          }
-        ],
-        "allowedExtensions": [
-          ".vst3",
-          ".json"
-        ],
-        "maxUnpackedBytes": 16625346
-      },
-      "uninstall": {
-        "method": "manifest"
-      },
-      "detect": {
-        "moduleNames": [
-          "BB Driver.vst3"
-        ],
-        "names": [
-          "BB Driver"
-        ],
-        "manufacturers": [
-          "CrownFx"
-        ]
-      },
-      "requires": {
-        "os": "windows",
-        "arch": "x64"
-      },
-      "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
-      "pageHosts": [
-        "github.com"
-      ]
-    },
     {
       "id": "crownfx-deepwave",
       "name": "Deepwave",
@@ -627,6 +564,69 @@
         ],
         "names": [
           "Drive GT"
+        ],
+        "manufacturers": [
+          "CrownFx"
+        ]
+      },
+      "requires": {
+        "os": "windows",
+        "arch": "x64"
+      },
+      "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
+      "pageHosts": [
+        "github.com"
+      ]
+    },
+    {
+      "id": "crownfx-bb-driver",
+      "name": "BB Driver",
+      "manufacturer": "CrownFx",
+      "category": "Drive",
+      "summary": "Overdrive britânico clássico com três sons (Medido, Circuito e Circuito escuro), do boost limpo ao crunch, com presets de fábrica.",
+      "notes": "Novo na 1.2.0: um só BB Driver com três sons; o BB Driver D e o D Alt saem da Loja.",
+      "type": "free",
+      "license": {
+        "spdx": "LicenseRef-CrownFx-EULA",
+        "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_BB-Driver_pt-BR.txt"
+      },
+      "redistribution": "allowed",
+      "version": "1.2.1",
+      "download": {
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-31/BB-Driver-1.2.1-win64.zip",
+        "hosts": [
+          "github.com",
+          "release-assets.githubusercontent.com",
+          "objects.githubusercontent.com"
+        ],
+        "sha256": "e44cc74b91b7ea6fb7cb25f8113decb4197866457432a5ade3e7b59c2326f1f4",
+        "size": 9196249,
+        "kind": "zip"
+      },
+      "install": {
+        "kind": "zip-vst3",
+        "destination": "user-vst3",
+        "expect": [
+          {
+            "name": "BB Driver.vst3",
+            "type": "dir"
+          }
+        ],
+        "allowedExtensions": [
+          ".vst3",
+          ".json"
+        ],
+        "maxUnpackedBytes": 200000000
+      },
+      "uninstall": {
+        "method": "manifest"
+      },
+      "detect": {
+        "moduleNames": [
+          "BB Driver.vst3"
+        ],
+        "names": [
+          "BB Driver"
         ],
         "manufacturers": [
           "CrownFx"
