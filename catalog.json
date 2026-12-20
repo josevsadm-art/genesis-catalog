@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 46,
-  "issuedAt": "2026-12-20T02:29:08Z",
-  "expiresAt": "2027-06-18T02:29:08Z",
+  "sequence": 47,
+  "issuedAt": "2026-12-20T03:12:02Z",
+  "expiresAt": "2027-06-18T03:12:02Z",
   "minAppVersion": "5.0.0",
   "allowedHosts": [
     "github.com",
@@ -123,69 +123,6 @@
         ],
         "names": [
           "Orbit 90"
-        ],
-        "manufacturers": [
-          "CrownFx"
-        ]
-      },
-      "requires": {
-        "os": "windows",
-        "arch": "x64"
-      },
-      "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
-      "pageHosts": [
-        "github.com"
-      ]
-    },
-    {
-      "id": "crownfx-flatline",
-      "name": "Flatline",
-      "manufacturer": "CrownFx",
-      "category": "Dinâmica",
-      "summary": "Compressor de pedal com OTA em três circuitos: Script (CA3080), Gray (versão cinza) e Reissue (LM13700), com Attack e Blend.",
-      "notes": "Primeira versão: circuito simulado (comparado ao SPICE), medidor de agulha da redução de ganho e 8 presets de fábrica.",
-      "type": "free",
-      "license": {
-        "spdx": "LicenseRef-CrownFx-EULA",
-        "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Flatline_pt-BR.txt"
-      },
-      "redistribution": "allowed",
-      "version": "1.0.1",
-      "download": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-37/Flatline-1.0.1-win64.zip",
-        "hosts": [
-          "github.com",
-          "release-assets.githubusercontent.com",
-          "objects.githubusercontent.com"
-        ],
-        "sha256": "d0f6dd97ff30982f8a5ff320fbdd87e5bed22026d574cd6a0c99036cb36fedf6",
-        "size": 36621755,
-        "kind": "zip"
-      },
-      "install": {
-        "kind": "zip-vst3",
-        "destination": "user-vst3",
-        "expect": [
-          {
-            "name": "Flatline.vst3",
-            "type": "dir"
-          }
-        ],
-        "allowedExtensions": [
-          ".vst3",
-          ".json"
-        ],
-        "maxUnpackedBytes": 200000000
-      },
-      "uninstall": {
-        "method": "manifest"
-      },
-      "detect": {
-        "moduleNames": [
-          "Flatline.vst3"
-        ],
-        "names": [
-          "Flatline"
         ],
         "manufacturers": [
           "CrownFx"
@@ -627,6 +564,69 @@
         ],
         "names": [
           "Codex D"
+        ],
+        "manufacturers": [
+          "CrownFx"
+        ]
+      },
+      "requires": {
+        "os": "windows",
+        "arch": "x64"
+      },
+      "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
+      "pageHosts": [
+        "github.com"
+      ]
+    },
+    {
+      "id": "crownfx-flatline",
+      "name": "Flatline",
+      "manufacturer": "CrownFx",
+      "category": "Dinâmica",
+      "summary": "Compressor de pedal com OTA em três circuitos: Script (CA3080), Gray (versão cinza) e Reissue (LM13700), com Attack e Blend.",
+      "notes": "Novo: knob Tone do sinal comprimido (no meio = som original), chave de Ruído do circuito real (-95 dBV, desligada por padrão) e medidor com luz de fundo e agulha em 128 quadros que segue o ataque e o release do pedal.",
+      "type": "free",
+      "license": {
+        "spdx": "LicenseRef-CrownFx-EULA",
+        "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Flatline_pt-BR.txt"
+      },
+      "redistribution": "allowed",
+      "version": "1.1.0",
+      "download": {
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-46/Flatline-1.1.0-win64.zip",
+        "hosts": [
+          "github.com",
+          "release-assets.githubusercontent.com",
+          "objects.githubusercontent.com"
+        ],
+        "sha256": "9d797bbd37ab85a808ed87e0acdd3a99b380d1b5d9f794f4f2bf6aaf263891e3",
+        "size": 48643478,
+        "kind": "zip"
+      },
+      "install": {
+        "kind": "zip-vst3",
+        "destination": "user-vst3",
+        "expect": [
+          {
+            "name": "Flatline.vst3",
+            "type": "dir"
+          }
+        ],
+        "allowedExtensions": [
+          ".vst3",
+          ".json"
+        ],
+        "maxUnpackedBytes": 200000000
+      },
+      "uninstall": {
+        "method": "manifest"
+      },
+      "detect": {
+        "moduleNames": [
+          "Flatline.vst3"
+        ],
+        "names": [
+          "Flatline"
         ],
         "manufacturers": [
           "CrownFx"
