@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 49,
-  "issuedAt": "2026-12-20T10:22:19Z",
-  "expiresAt": "2027-06-18T10:22:19Z",
+  "sequence": 50,
+  "issuedAt": "2026-12-20T20:49:56Z",
+  "expiresAt": "2027-06-18T20:49:56Z",
   "minAppVersion": "5.0.0",
   "allowedHosts": [
     "github.com",
@@ -584,23 +584,23 @@
       "manufacturer": "CrownFx",
       "category": "Modulação",
       "summary": "Phaser de quatro estágios com o circuito do phaser laranja clássico: versões Script (1974) e Block (1977).",
-      "notes": "Novo na 1.0.3: velocidade calibrada no pedal real (mais lento ~0,6 Hz, como as unidades medidas). Na 1.0.2: com o pedal desligado o estéreo passa intacto.",
+      "notes": "Novo na 1.0.4: estéreo de verdade com o pedal ligado (cada lado no seu circuito, LFO junto). Na 1.0.3: velocidade calibrada no pedal real.",
       "type": "free",
       "license": {
         "spdx": "LicenseRef-CrownFx-EULA",
         "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Orbit-90_pt-BR.txt"
       },
       "redistribution": "allowed",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "download": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-48/Orbit-90-1.0.3-win64.zip",
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-49/Orbit-90-1.0.4-win64.zip",
         "hosts": [
           "github.com",
           "release-assets.githubusercontent.com",
           "objects.githubusercontent.com"
         ],
-        "sha256": "537e2f1b807aa09b8869f88a11b16e3f52d9488d96b6d0a23beb689f395e485d",
-        "size": 31336109,
+        "sha256": "36a2e5ab3db0cdff36c573d04bd09c8b3a269ffa6031fac862e43a79de30d098",
+        "size": 31336418,
         "kind": "zip"
       },
       "install": {
