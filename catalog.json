@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 47,
-  "issuedAt": "2026-12-20T03:12:02Z",
-  "expiresAt": "2027-06-18T03:12:02Z",
+  "sequence": 48,
+  "issuedAt": "2026-12-20T03:13:37Z",
+  "expiresAt": "2027-06-18T03:13:37Z",
   "minAppVersion": "5.0.0",
   "allowedHosts": [
     "github.com",
@@ -17,23 +17,23 @@
       "manufacturer": "CrownFx",
       "category": "Modulação",
       "summary": "Chorus analógico de pedal em duas versões: o circuito original e a placa modificada.",
-      "notes": "Novo na 0.2.3: mantém o estéreo (L e R passam separados, sem somar em mono, e em bypass cada lado sai como entrou).",
+      "notes": "Novo na 0.2.4: atraso e agudos do chorus mais próximos do CE-2 real (medidos em vídeos do pedal).",
       "type": "free",
       "license": {
         "spdx": "LicenseRef-CrownFx-EULA",
         "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Deepwave_pt-BR.txt"
       },
       "redistribution": "allowed",
-      "version": "0.2.3",
+      "version": "0.2.4",
       "download": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-17/Deepwave-0.2.3-win64.zip",
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-47/Deepwave-0.2.4-win64.zip",
         "hosts": [
           "github.com",
           "release-assets.githubusercontent.com",
           "objects.githubusercontent.com"
         ],
-        "sha256": "483f2691329e2840e84fd1d01ff92c1a7960458ac195f204462b4768fa072271",
-        "size": 22024160,
+        "sha256": "919016d971c5a20add84d54724bba0ed45fc2c79fc788906b1237b759eb563d5",
+        "size": 22024303,
         "kind": "zip"
       },
       "install": {
