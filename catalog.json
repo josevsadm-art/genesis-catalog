@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 45,
-  "issuedAt": "2026-12-20T02:22:31Z",
-  "expiresAt": "2027-06-18T02:22:31Z",
+  "sequence": 46,
+  "issuedAt": "2026-12-20T02:29:08Z",
+  "expiresAt": "2027-06-18T02:29:08Z",
   "minAppVersion": "5.0.0",
   "allowedHosts": [
     "github.com",
@@ -186,69 +186,6 @@
         ],
         "names": [
           "Flatline"
-        ],
-        "manufacturers": [
-          "CrownFx"
-        ]
-      },
-      "requires": {
-        "os": "windows",
-        "arch": "x64"
-      },
-      "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
-      "pageHosts": [
-        "github.com"
-      ]
-    },
-    {
-      "id": "crownfx-codex-d",
-      "name": "Codex D",
-      "manufacturer": "CrownFx",
-      "category": "Delay",
-      "summary": "Delay multimodo estéreo: 12 modos (Clean, Cloud, Shimmer, Reverse, Tape, BBD...), CTL com Hold/Warp/Twist e Sync com a DAW.",
-      "notes": "Novo na 1.6.0: SHIMMER afinado pelo DD-500 real: cauda longa como no pedal, oitavas que sobem e somem antes da nota, estéreo quase mono e OVERTONE com +1 e +2 oitavas em mono. Padrões do patch oficial.",
-      "type": "free",
-      "license": {
-        "spdx": "LicenseRef-CrownFx-EULA",
-        "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Codex-D_pt-BR.txt"
-      },
-      "redistribution": "allowed",
-      "version": "1.6.0",
-      "download": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-38/Codex-D-1.6.0-win64.zip",
-        "hosts": [
-          "github.com",
-          "release-assets.githubusercontent.com",
-          "objects.githubusercontent.com"
-        ],
-        "sha256": "8f3c7ac9a669fb25ab5f975b989cd09e8758d65e4f4aed9f1a937666bff58458",
-        "size": 80097317,
-        "kind": "zip"
-      },
-      "install": {
-        "kind": "zip-vst3",
-        "destination": "user-vst3",
-        "expect": [
-          {
-            "name": "Codex D.vst3",
-            "type": "dir"
-          }
-        ],
-        "allowedExtensions": [
-          ".vst3",
-          ".json"
-        ],
-        "maxUnpackedBytes": 200000000
-      },
-      "uninstall": {
-        "method": "manifest"
-      },
-      "detect": {
-        "moduleNames": [
-          "Codex D.vst3"
-        ],
-        "names": [
-          "Codex D"
         ],
         "manufacturers": [
           "CrownFx"
@@ -627,6 +564,69 @@
         ],
         "names": [
           "Lamina"
+        ],
+        "manufacturers": [
+          "CrownFx"
+        ]
+      },
+      "requires": {
+        "os": "windows",
+        "arch": "x64"
+      },
+      "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
+      "pageHosts": [
+        "github.com"
+      ]
+    },
+    {
+      "id": "crownfx-codex-d",
+      "name": "Codex D",
+      "manufacturer": "CrownFx",
+      "category": "Delay",
+      "summary": "Delay multimodo estéreo: 12 modos (Clean, Cloud, Shimmer, Reverse, Tape, BBD...), CTL com Hold/Warp/Twist e Sync com a DAW.",
+      "notes": "Novo na 1.7.0: SHIMMER com PITCH livre e FINE, PITCH2 e PS2 FEEDBACK do pedal, cauda como no DD-500; LO-FI e tremolo do SFX corrigidos; VINTAGE e ANALOG com o timbre medido no pedal real.",
+      "type": "free",
+      "license": {
+        "spdx": "LicenseRef-CrownFx-EULA",
+        "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Codex-D_pt-BR.txt"
+      },
+      "redistribution": "allowed",
+      "version": "1.7.0",
+      "download": {
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-45/Codex-D-1.7.0-win64.zip",
+        "hosts": [
+          "github.com",
+          "release-assets.githubusercontent.com",
+          "objects.githubusercontent.com"
+        ],
+        "sha256": "30d54dfd277a6e041069e4eca5dbbf7a83d6273f815df542d422b5cb743a1e72",
+        "size": 80099355,
+        "kind": "zip"
+      },
+      "install": {
+        "kind": "zip-vst3",
+        "destination": "user-vst3",
+        "expect": [
+          {
+            "name": "Codex D.vst3",
+            "type": "dir"
+          }
+        ],
+        "allowedExtensions": [
+          ".vst3",
+          ".json"
+        ],
+        "maxUnpackedBytes": 200000000
+      },
+      "uninstall": {
+        "method": "manifest"
+      },
+      "detect": {
+        "moduleNames": [
+          "Codex D.vst3"
+        ],
+        "names": [
+          "Codex D"
         ],
         "manufacturers": [
           "CrownFx"
