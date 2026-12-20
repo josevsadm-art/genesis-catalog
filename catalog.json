@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 50,
-  "issuedAt": "2026-12-20T20:49:56Z",
-  "expiresAt": "2027-06-18T20:49:56Z",
+  "sequence": 51,
+  "issuedAt": "2026-12-20T22:39:22Z",
+  "expiresAt": "2027-06-18T22:39:22Z",
   "minAppVersion": "5.0.0",
   "allowedHosts": [
     "github.com",
@@ -123,69 +123,6 @@
         ],
         "names": [
           "Drive GT"
-        ],
-        "manufacturers": [
-          "CrownFx"
-        ]
-      },
-      "requires": {
-        "os": "windows",
-        "arch": "x64"
-      },
-      "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
-      "pageHosts": [
-        "github.com"
-      ]
-    },
-    {
-      "id": "crownfx-echolyre",
-      "name": "Echolyre",
-      "manufacturer": "CrownFx",
-      "category": "Delay",
-      "summary": "Delay com o som da plataforma FV-1: três modos (Mod, Tape e Space), cabeças em razões pitagóricas e Sync com a DAW.",
-      "notes": "Novo na 0.1.6: o balanço da fita do modo Tape agora é de 2 Hz, medido no pedal real (antes 0,9 Hz com tremida rápida). Segue com os knobs lineares e o estéreo da cadeia.",
-      "type": "free",
-      "license": {
-        "spdx": "LicenseRef-CrownFx-EULA",
-        "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Echolyre_pt-BR.txt"
-      },
-      "redistribution": "allowed",
-      "version": "0.1.6",
-      "download": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-40/Echolyre-0.1.6-win64.zip",
-        "hosts": [
-          "github.com",
-          "release-assets.githubusercontent.com",
-          "objects.githubusercontent.com"
-        ],
-        "sha256": "e78bdf8c2cb8009b0aaf0225d8e555378cd8b23bea37f1761f5938bc1b8633ca",
-        "size": 48601317,
-        "kind": "zip"
-      },
-      "install": {
-        "kind": "zip-vst3",
-        "destination": "user-vst3",
-        "expect": [
-          {
-            "name": "Echolyre.vst3",
-            "type": "dir"
-          }
-        ],
-        "allowedExtensions": [
-          ".vst3",
-          ".json"
-        ],
-        "maxUnpackedBytes": 200000000
-      },
-      "uninstall": {
-        "method": "manifest"
-      },
-      "detect": {
-        "moduleNames": [
-          "Echolyre.vst3"
-        ],
-        "names": [
-          "Echolyre"
         ],
         "manufacturers": [
           "CrownFx"
@@ -627,6 +564,69 @@
         ],
         "names": [
           "Orbit 90"
+        ],
+        "manufacturers": [
+          "CrownFx"
+        ]
+      },
+      "requires": {
+        "os": "windows",
+        "arch": "x64"
+      },
+      "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
+      "pageHosts": [
+        "github.com"
+      ]
+    },
+    {
+      "id": "crownfx-echolyre",
+      "name": "Echolyre",
+      "manufacturer": "CrownFx",
+      "category": "Delay",
+      "summary": "Delay com o som da plataforma FV-1: três modos (Mod, Tape e Space), cabeças em razões pitagóricas e Sync com a DAW.",
+      "notes": "Novo na 0.1.7: o Feedback muda desde o começo do knob (linear como no pedal) e o knob Volume saiu, ficando só o Mix. Presets e sessões abrem com o mesmo som. Inclui o balanço de 2 Hz da fita da 0.1.6.",
+      "type": "free",
+      "license": {
+        "spdx": "LicenseRef-CrownFx-EULA",
+        "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Echolyre_pt-BR.txt"
+      },
+      "redistribution": "allowed",
+      "version": "0.1.7",
+      "download": {
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-50/Echolyre-0.1.7-win64.zip",
+        "hosts": [
+          "github.com",
+          "release-assets.githubusercontent.com",
+          "objects.githubusercontent.com"
+        ],
+        "sha256": "75d475fa0863597e0900ea20e1e5aedcc4677d51c156a2aff3f33a22e6b19743",
+        "size": 42912072,
+        "kind": "zip"
+      },
+      "install": {
+        "kind": "zip-vst3",
+        "destination": "user-vst3",
+        "expect": [
+          {
+            "name": "Echolyre.vst3",
+            "type": "dir"
+          }
+        ],
+        "allowedExtensions": [
+          ".vst3",
+          ".json"
+        ],
+        "maxUnpackedBytes": 200000000
+      },
+      "uninstall": {
+        "method": "manifest"
+      },
+      "detect": {
+        "moduleNames": [
+          "Echolyre.vst3"
+        ],
+        "names": [
+          "Echolyre"
         ],
         "manufacturers": [
           "CrownFx"
