@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 52,
-  "issuedAt": "2026-12-20T22:43:17Z",
-  "expiresAt": "2027-06-18T22:43:17Z",
+  "sequence": 53,
+  "issuedAt": "2026-12-20T22:47:54Z",
+  "expiresAt": "2027-06-18T22:47:54Z",
   "minAppVersion": "5.0.0",
   "allowedHosts": [
     "github.com",
@@ -584,23 +584,23 @@
       "manufacturer": "CrownFx",
       "category": "Modulação",
       "summary": "Phaser de quatro estágios com o circuito do phaser laranja clássico: versões Script (1974) e Block (1977).",
-      "notes": "Novo na 1.0.5: o Bias funciona no knob inteiro (antes só perto de um ponto). Na 1.0.4: estéreo de verdade com o pedal ligado.",
+      "notes": "Novo na 1.0.6: chave Stereo (o lado direito varre ao contrário do esquerdo; desligada soa como o pedal). Na 1.0.5: Bias no knob inteiro.",
       "type": "free",
       "license": {
         "spdx": "LicenseRef-CrownFx-EULA",
         "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Orbit-90_pt-BR.txt"
       },
       "redistribution": "allowed",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "download": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-51/Orbit-90-1.0.5-win64.zip",
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-52/Orbit-90-1.0.6-win64.zip",
         "hosts": [
           "github.com",
           "release-assets.githubusercontent.com",
           "objects.githubusercontent.com"
         ],
-        "sha256": "b6c318b9d5ef4727b5d26ef4131e3af4f47db15af3c270f362862170f380eb67",
-        "size": 31336534,
+        "sha256": "4c8575454eeeef0d91f077e311c4458fc764cc020ec011c5022df8e5f352c9e5",
+        "size": 31337167,
         "kind": "zip"
       },
       "install": {
