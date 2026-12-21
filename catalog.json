@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 55,
-  "issuedAt": "2026-12-21T01:17:32Z",
-  "expiresAt": "2027-06-19T01:17:32Z",
+  "sequence": 56,
+  "issuedAt": "2026-12-21T02:09:40Z",
+  "expiresAt": "2027-06-19T02:09:40Z",
   "minAppVersion": "5.0.0",
   "allowedHosts": [
     "github.com",
@@ -584,23 +584,23 @@
       "manufacturer": "CrownFx",
       "category": "Delay",
       "summary": "Delay multimodo estéreo: 12 modos (Clean, Cloud, Shimmer, Reverse, Tape, BBD...), CTL com Hold/Warp/Twist e Sync com a DAW.",
-      "notes": "Novo na 1.8.1: SYNC próprio de cada motor (o pedal SYNC age no motor da frente); placa MODE na faixa de baixo escolhe o modo do motor da frente; aba A / B do EDIT sem os controles que já estão no pedal.",
+      "notes": "Novo na 1.8.2: a placa do meio da faixa de baixo mostra e ajusta o parâmetro do modo do motor da frente (o mesmo do EDIT > MODE, ex. FB DAMP no REVERSE); arraste ou rodinha ajusta, dois cliques voltam ao padrão, um clique abre o EDIT > MODE.",
       "type": "free",
       "license": {
         "spdx": "LicenseRef-CrownFx-EULA",
         "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Codex-D_pt-BR.txt"
       },
       "redistribution": "allowed",
-      "version": "1.8.1",
+      "version": "1.8.2",
       "download": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-54/Codex-D-1.8.1-win64.zip",
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-55/Codex-D-1.8.2-win64.zip",
         "hosts": [
           "github.com",
           "release-assets.githubusercontent.com",
           "objects.githubusercontent.com"
         ],
-        "sha256": "b58840cdc044a524942fc5a893ff959eb0fa31a92ae30c66f08548f1a55600ef",
-        "size": 80105898,
+        "sha256": "2f483fc2a67422ba33cb7d6475f9bbd7eefc1ffaf5c14f79737144e35c848241",
+        "size": 80108147,
         "kind": "zip"
       },
       "install": {
