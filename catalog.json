@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 62,
-  "issuedAt": "2026-12-22T15:39:51Z",
-  "expiresAt": "2027-06-20T15:39:51Z",
+  "sequence": 63,
+  "issuedAt": "2026-12-22T17:23:41Z",
+  "expiresAt": "2027-06-20T17:23:41Z",
   "minAppVersion": "5.0.0",
   "allowedHosts": [
     "github.com",
@@ -587,69 +587,6 @@
       }
     },
     {
-      "id": "crownfx-stratum",
-      "name": "Stratum",
-      "manufacturer": "CrownFx",
-      "category": "Pitch",
-      "summary": "Oitavador polifônico: duas oitavas acima e abaixo da guitarra, com Attack em swell, filtro passa-baixa, Detune e 8 presets.",
-      "notes": "Novo na 0.1.2: imagens do pedal mais nítidas, sem granulado nem retângulo ao apertar botões e pisantes. Preset do usuário (menu ••• de cima). Latência de ~25 ms; corte do LP, níveis do Q e Detune são estimativas.",
-      "type": "free",
-      "license": {
-        "spdx": "LicenseRef-CrownFx-EULA",
-        "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Stratum_pt-BR.txt"
-      },
-      "redistribution": "allowed",
-      "version": "0.1.2",
-      "download": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-60/Stratum-0.1.2-win64.zip",
-        "hosts": [
-          "github.com",
-          "release-assets.githubusercontent.com",
-          "objects.githubusercontent.com"
-        ],
-        "sha256": "f53d63fbef3731a17d04c43e5292c226a7f73c43cbde22712345f3ac11fed41a",
-        "size": 25741482,
-        "kind": "zip"
-      },
-      "install": {
-        "kind": "zip-vst3",
-        "destination": "user-vst3",
-        "expect": [
-          {
-            "name": "Stratum.vst3",
-            "type": "dir"
-          }
-        ],
-        "allowedExtensions": [
-          ".vst3",
-          ".json"
-        ],
-        "maxUnpackedBytes": 200000000
-      },
-      "uninstall": {
-        "method": "manifest"
-      },
-      "detect": {
-        "moduleNames": [
-          "Stratum.vst3"
-        ],
-        "names": [
-          "Stratum"
-        ],
-        "manufacturers": [
-          "CrownFx"
-        ]
-      },
-      "requires": {
-        "os": "windows",
-        "arch": "x64"
-      },
-      "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
-      "pageHosts": [
-        "github.com"
-      ]
-    },
-    {
       "id": "crownfx-ratchet",
       "name": "Ratchet",
       "manufacturer": "CrownFx",
@@ -718,6 +655,77 @@
         ],
         "sha256": "c0ce5d22560f3867ec1f4c15cb9f549d8cad4b4044c7aa5639ee01a0dd752262",
         "size": 496938
+      }
+    },
+    {
+      "id": "crownfx-stratum",
+      "name": "Stratum",
+      "manufacturer": "CrownFx",
+      "category": "Pitch",
+      "summary": "Oitavador polifônico: duas oitavas acima e abaixo da guitarra, com Attack em swell, filtro passa-baixa, Detune e 8 presets.",
+      "notes": "Novo na 0.1.3: as oitavas respondem mais rápido à palhetada (de ~20 para menos de 10 ms em média), com a nota sustentada igual. Corrige o fundo do pedal com o Windows em 125 a 200 %. Corte do LP, níveis do Q e Detune são estimativas.",
+      "type": "free",
+      "license": {
+        "spdx": "LicenseRef-CrownFx-EULA",
+        "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Stratum_pt-BR.txt"
+      },
+      "redistribution": "allowed",
+      "version": "0.1.3",
+      "download": {
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-62/Stratum-0.1.3-win64.zip",
+        "hosts": [
+          "github.com",
+          "release-assets.githubusercontent.com",
+          "objects.githubusercontent.com"
+        ],
+        "sha256": "78e65f58bc41eb45939ae2ec750cc2cbb281ee7d54a718fe7f584fa50bffe995",
+        "size": 25745790,
+        "kind": "zip"
+      },
+      "install": {
+        "kind": "zip-vst3",
+        "destination": "user-vst3",
+        "expect": [
+          {
+            "name": "Stratum.vst3",
+            "type": "dir"
+          }
+        ],
+        "allowedExtensions": [
+          ".vst3",
+          ".json"
+        ],
+        "maxUnpackedBytes": 200000000
+      },
+      "uninstall": {
+        "method": "manifest"
+      },
+      "detect": {
+        "moduleNames": [
+          "Stratum.vst3"
+        ],
+        "names": [
+          "Stratum"
+        ],
+        "manufacturers": [
+          "CrownFx"
+        ]
+      },
+      "requires": {
+        "os": "windows",
+        "arch": "x64"
+      },
+      "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
+      "pageHosts": [
+        "github.com"
+      ],
+      "photo": {
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-62/crownfx-stratum.png",
+        "hosts": [
+          "github.com"
+        ],
+        "sha256": "7dab7db465f02d51d2f8b6780522c8672e09dd244199550f396d1d03584f718e",
+        "size": 419758
       }
     }
   ]
