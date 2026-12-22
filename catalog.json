@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 64,
-  "issuedAt": "2026-12-22T19:39:16Z",
-  "expiresAt": "2027-06-20T19:39:16Z",
+  "sequence": 65,
+  "issuedAt": "2026-12-22T20:11:21Z",
+  "expiresAt": "2027-06-20T20:11:21Z",
   "minAppVersion": "5.0.0",
   "allowedHosts": [
     "github.com",
@@ -72,7 +72,15 @@
       "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
       "pageHosts": [
         "github.com"
-      ]
+      ],
+      "photo": {
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/fotos-1/crownfx-deepwave.png",
+        "hosts": [
+          "github.com"
+        ],
+        "sha256": "3b75fd46869bf32c0e8d4185d3adcab7ab75f6d51b2be1a1ad4c4879d666d07f",
+        "size": 346464
+      }
     },
     {
       "id": "crownfx-bb-driver",
@@ -135,7 +143,15 @@
       "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
       "pageHosts": [
         "github.com"
-      ]
+      ],
+      "photo": {
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/fotos-1/crownfx-bb-driver.png",
+        "hosts": [
+          "github.com"
+        ],
+        "sha256": "fe112e6b59d846f277a0ad411c4b020e08afe8236243034486a9dc9baf72fa71",
+        "size": 843531
+      }
     },
     {
       "id": "crownfx-neon-tide",
@@ -198,7 +214,15 @@
       "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
       "pageHosts": [
         "github.com"
-      ]
+      ],
+      "photo": {
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/fotos-1/crownfx-neon-tide.png",
+        "hosts": [
+          "github.com"
+        ],
+        "sha256": "d46faf654e5b54c847f689f0701fc0513d6360e025427935c90dedbac509d6fd",
+        "size": 869106
+      }
     },
     {
       "id": "crownfx-flatline",
@@ -261,7 +285,15 @@
       "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
       "pageHosts": [
         "github.com"
-      ]
+      ],
+      "photo": {
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/fotos-1/crownfx-flatline.png",
+        "hosts": [
+          "github.com"
+        ],
+        "sha256": "80055672144af4f53837191e4180af8d4b6cf7a602484b22ba624556a57704e9",
+        "size": 392430
+      }
     },
     {
       "id": "crownfx-echolyre",
@@ -324,7 +356,15 @@
       "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
       "pageHosts": [
         "github.com"
-      ]
+      ],
+      "photo": {
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/fotos-1/crownfx-echolyre.png",
+        "hosts": [
+          "github.com"
+        ],
+        "sha256": "dd737e81326b26bcead37a079a9b5ef28d90f69ffb141a8daff68515d8ce60b2",
+        "size": 408928
+      }
     },
     {
       "id": "crownfx-orbit-90",
@@ -387,7 +427,15 @@
       "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
       "pageHosts": [
         "github.com"
-      ]
+      ],
+      "photo": {
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/fotos-1/crownfx-orbit-90.png",
+        "hosts": [
+          "github.com"
+        ],
+        "sha256": "20c3ce94eae6cc35660f738a9eae78e2c843a95fb83dea73df50c92029c62c05",
+        "size": 336996
+      }
     },
     {
       "id": "crownfx-codex-d",
@@ -450,7 +498,15 @@
       "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
       "pageHosts": [
         "github.com"
-      ]
+      ],
+      "photo": {
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/fotos-1/crownfx-codex-d.png",
+        "hosts": [
+          "github.com"
+        ],
+        "sha256": "2d278b471e22ae647f8229209bd5bf7f67bc8c00353bee5fd6939aabf6d93262",
+        "size": 453373
+      }
     },
     {
       "id": "crownfx-lamina",
@@ -513,7 +569,15 @@
       "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
       "pageHosts": [
         "github.com"
-      ]
+      ],
+      "photo": {
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/fotos-1/crownfx-lamina.png",
+        "hosts": [
+          "github.com"
+        ],
+        "sha256": "aefa2a432f4f989508a0d228a9bef0ab3914dfe719784d19d6417cc0f739cf77",
+        "size": 630879
+      }
     },
     {
       "id": "crownfx-ratchet",
@@ -578,7 +642,7 @@
         "github.com"
       ],
       "photo": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-61/crownfx-ratchet.png",
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/fotos-1/crownfx-ratchet.png",
         "hosts": [
           "github.com"
         ],
@@ -649,7 +713,7 @@
         "github.com"
       ],
       "photo": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-62/crownfx-stratum.png",
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/fotos-1/crownfx-stratum.png",
         "hosts": [
           "github.com"
         ],
@@ -720,7 +784,7 @@
         "github.com"
       ],
       "photo": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-63/crownfx-drive-gt.png",
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/fotos-1/crownfx-drive-gt.png",
         "hosts": [
           "github.com"
         ],
