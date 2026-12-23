@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 71,
-  "issuedAt": "2026-12-23T23:32:19Z",
-  "expiresAt": "2027-06-21T23:32:19Z",
+  "sequence": 72,
+  "issuedAt": "2026-12-23T23:41:07Z",
+  "expiresAt": "2027-06-21T23:41:07Z",
   "minAppVersion": "5.0.0",
   "allowedHosts": [
     "github.com",
@@ -80,77 +80,6 @@
         ],
         "sha256": "3b75fd46869bf32c0e8d4185d3adcab7ab75f6d51b2be1a1ad4c4879d666d07f",
         "size": 346464
-      }
-    },
-    {
-      "id": "crownfx-neon-tide",
-      "name": "Neon Tide",
-      "manufacturer": "CrownFx",
-      "category": "Modulação",
-      "summary": "Tremolo de amp valvulado em três circuitos: Harmonic (duas bandas), Optical (neon + LDR) e Bias, com Sync ao andamento.",
-      "notes": "Novo na 1.1.0: velocidades e forma medidas em amps Fender reais (óptico com topo largo, harmônico e bias mais fundos), Bias com perfis Princeton Reissue ou 1966 no menu e oscilador que parte do repouso ao ligar o pedal.",
-      "type": "free",
-      "license": {
-        "spdx": "LicenseRef-CrownFx-EULA",
-        "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Neon-Tide_pt-BR.txt"
-      },
-      "redistribution": "allowed",
-      "version": "1.1.0",
-      "download": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-42/Neon-Tide-1.1.0-win64.zip",
-        "hosts": [
-          "github.com",
-          "release-assets.githubusercontent.com",
-          "objects.githubusercontent.com"
-        ],
-        "sha256": "b85f667b0836454dcb507c016b111a66f250c179fb7136b82c8463b27a4ea5b9",
-        "size": 57658616,
-        "kind": "zip"
-      },
-      "install": {
-        "kind": "zip-vst3",
-        "destination": "user-vst3",
-        "expect": [
-          {
-            "name": "Neon Tide.vst3",
-            "type": "dir"
-          }
-        ],
-        "allowedExtensions": [
-          ".vst3",
-          ".json"
-        ],
-        "maxUnpackedBytes": 200000000
-      },
-      "uninstall": {
-        "method": "manifest"
-      },
-      "detect": {
-        "moduleNames": [
-          "Neon Tide.vst3"
-        ],
-        "names": [
-          "Neon Tide"
-        ],
-        "manufacturers": [
-          "CrownFx"
-        ]
-      },
-      "requires": {
-        "os": "windows",
-        "arch": "x64"
-      },
-      "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
-      "pageHosts": [
-        "github.com"
-      ],
-      "photo": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/fotos-1/crownfx-neon-tide.png",
-        "hosts": [
-          "github.com"
-        ],
-        "sha256": "d46faf654e5b54c847f689f0701fc0513d6360e025427935c90dedbac509d6fd",
-        "size": 869106
       }
     },
     {
@@ -790,6 +719,77 @@
         ],
         "sha256": "fe112e6b59d846f277a0ad411c4b020e08afe8236243034486a9dc9baf72fa71",
         "size": 843531
+      }
+    },
+    {
+      "id": "crownfx-neon-tide",
+      "name": "Neon Tide",
+      "manufacturer": "CrownFx",
+      "category": "Modulação",
+      "summary": "Tremolo de amp valvulado em três circuitos: Harmonic (duas bandas), Optical (neon + LDR) e Bias, com Sync ao andamento.",
+      "notes": "Novo na 1.1.1: o plugin não trava mais o DAW se o host mandar áudio antes de preparar. O som não muda.",
+      "type": "free",
+      "license": {
+        "spdx": "LicenseRef-CrownFx-EULA",
+        "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Neon-Tide_pt-BR.txt"
+      },
+      "redistribution": "allowed",
+      "version": "1.1.1",
+      "download": {
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-70/Neon-Tide-1.1.1-win64.zip",
+        "hosts": [
+          "github.com",
+          "release-assets.githubusercontent.com",
+          "objects.githubusercontent.com"
+        ],
+        "sha256": "d001970a7281595d5ec3bc05be3770403e9e666e6c74cb2984a34e7c3b336475",
+        "size": 57656257,
+        "kind": "zip"
+      },
+      "install": {
+        "kind": "zip-vst3",
+        "destination": "user-vst3",
+        "expect": [
+          {
+            "name": "Neon Tide.vst3",
+            "type": "dir"
+          }
+        ],
+        "allowedExtensions": [
+          ".vst3",
+          ".json"
+        ],
+        "maxUnpackedBytes": 200000000
+      },
+      "uninstall": {
+        "method": "manifest"
+      },
+      "detect": {
+        "moduleNames": [
+          "Neon Tide.vst3"
+        ],
+        "names": [
+          "Neon Tide"
+        ],
+        "manufacturers": [
+          "CrownFx"
+        ]
+      },
+      "requires": {
+        "os": "windows",
+        "arch": "x64"
+      },
+      "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
+      "pageHosts": [
+        "github.com"
+      ],
+      "photo": {
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-70/crownfx-neon-tide.png",
+        "hosts": [
+          "github.com"
+        ],
+        "sha256": "d46faf654e5b54c847f689f0701fc0513d6360e025427935c90dedbac509d6fd",
+        "size": 869106
       }
     }
   ]
