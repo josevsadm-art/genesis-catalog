@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 82,
-  "issuedAt": "2026-12-24T15:06:51Z",
-  "expiresAt": "2027-06-22T15:06:51Z",
+  "sequence": 83,
+  "issuedAt": "2026-12-24T15:08:25Z",
+  "expiresAt": "2027-06-22T15:08:25Z",
   "minAppVersion": "5.0.0",
   "allowedHosts": [
     "github.com",
@@ -151,77 +151,6 @@
         ],
         "sha256": "d46faf654e5b54c847f689f0701fc0513d6360e025427935c90dedbac509d6fd",
         "size": 869106
-      }
-    },
-    {
-      "id": "crownfx-orbit-90",
-      "name": "Orbit 90",
-      "manufacturer": "CrownFx",
-      "category": "Modulação",
-      "summary": "Phaser de quatro estágios com o circuito do phaser laranja clássico: versões Script (1974) e Block (1977).",
-      "notes": "Novo na 1.0.7: o plugin não trava mais o DAW se o host mandar áudio antes de preparar. O som não muda.",
-      "type": "free",
-      "license": {
-        "spdx": "LicenseRef-CrownFx-EULA",
-        "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Orbit-90_pt-BR.txt"
-      },
-      "redistribution": "allowed",
-      "version": "1.0.7",
-      "download": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-71/Orbit-90-1.0.7-win64.zip",
-        "hosts": [
-          "github.com",
-          "release-assets.githubusercontent.com",
-          "objects.githubusercontent.com"
-        ],
-        "sha256": "61319239712ea41242e01806711541d668dce4138c0b6016004e7a0f3ead9009",
-        "size": 31334139,
-        "kind": "zip"
-      },
-      "install": {
-        "kind": "zip-vst3",
-        "destination": "user-vst3",
-        "expect": [
-          {
-            "name": "Orbit 90.vst3",
-            "type": "dir"
-          }
-        ],
-        "allowedExtensions": [
-          ".vst3",
-          ".json"
-        ],
-        "maxUnpackedBytes": 200000000
-      },
-      "uninstall": {
-        "method": "manifest"
-      },
-      "detect": {
-        "moduleNames": [
-          "Orbit 90.vst3"
-        ],
-        "names": [
-          "Orbit 90"
-        ],
-        "manufacturers": [
-          "CrownFx"
-        ]
-      },
-      "requires": {
-        "os": "windows",
-        "arch": "x64"
-      },
-      "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
-      "pageHosts": [
-        "github.com"
-      ],
-      "photo": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-71/crownfx-orbit-90.png",
-        "hosts": [
-          "github.com"
-        ],
-        "sha256": "20c3ce94eae6cc35660f738a9eae78e2c843a95fb83dea73df50c92029c62c05",
-        "size": 336996
       }
     },
     {
@@ -790,6 +719,77 @@
         ],
         "sha256": "c0ce5d22560f3867ec1f4c15cb9f549d8cad4b4044c7aa5639ee01a0dd752262",
         "size": 496938
+      }
+    },
+    {
+      "id": "crownfx-orbit-90",
+      "name": "Orbit 90",
+      "manufacturer": "CrownFx",
+      "category": "Modulação",
+      "summary": "Phaser de quatro estágios com o circuito do phaser laranja clássico: versões Script (1974) e Block (1977).",
+      "notes": "Novo na 1.0.8: com o pedal desligado o plugin não processa mais o áudio nem o LFO (antes gastava a CPU toda) e some o retângulo branco ao apertar os botões. O som ligado não muda.",
+      "type": "free",
+      "license": {
+        "spdx": "LicenseRef-CrownFx-EULA",
+        "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Orbit-90_pt-BR.txt"
+      },
+      "redistribution": "allowed",
+      "version": "1.0.8",
+      "download": {
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-81/Orbit-90-1.0.8-win64.zip",
+        "hosts": [
+          "github.com",
+          "release-assets.githubusercontent.com",
+          "objects.githubusercontent.com"
+        ],
+        "sha256": "5598d12f3c8ddb1696bc49441748ba4d4f981ce248f7b5b5cc563066d72d048f",
+        "size": 31334253,
+        "kind": "zip"
+      },
+      "install": {
+        "kind": "zip-vst3",
+        "destination": "user-vst3",
+        "expect": [
+          {
+            "name": "Orbit 90.vst3",
+            "type": "dir"
+          }
+        ],
+        "allowedExtensions": [
+          ".vst3",
+          ".json"
+        ],
+        "maxUnpackedBytes": 200000000
+      },
+      "uninstall": {
+        "method": "manifest"
+      },
+      "detect": {
+        "moduleNames": [
+          "Orbit 90.vst3"
+        ],
+        "names": [
+          "Orbit 90"
+        ],
+        "manufacturers": [
+          "CrownFx"
+        ]
+      },
+      "requires": {
+        "os": "windows",
+        "arch": "x64"
+      },
+      "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
+      "pageHosts": [
+        "github.com"
+      ],
+      "photo": {
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-81/crownfx-orbit-90.png",
+        "hosts": [
+          "github.com"
+        ],
+        "sha256": "20c3ce94eae6cc35660f738a9eae78e2c843a95fb83dea73df50c92029c62c05",
+        "size": 336996
       }
     }
   ]
