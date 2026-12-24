@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 77,
-  "issuedAt": "2026-12-24T01:57:05Z",
-  "expiresAt": "2027-06-22T01:57:05Z",
+  "sequence": 78,
+  "issuedAt": "2026-12-24T02:06:13Z",
+  "expiresAt": "2027-06-22T02:06:13Z",
   "minAppVersion": "5.0.0",
   "allowedHosts": [
     "github.com",
@@ -80,77 +80,6 @@
         ],
         "sha256": "3b75fd46869bf32c0e8d4185d3adcab7ab75f6d51b2be1a1ad4c4879d666d07f",
         "size": 346464
-      }
-    },
-    {
-      "id": "crownfx-codex-d",
-      "name": "Codex D",
-      "manufacturer": "CrownFx",
-      "category": "Delay",
-      "summary": "Delay multimodo estéreo: 12 modos (Clean, Cloud, Shimmer, Reverse, Tape, BBD...), CTL com Hold/Warp/Twist e Sync com a DAW.",
-      "notes": "Novo na 1.8.2: a placa do meio da faixa de baixo mostra e ajusta o parâmetro do modo do motor da frente (o mesmo do EDIT > MODE, ex. FB DAMP no REVERSE); arraste ou rodinha ajusta, dois cliques voltam ao padrão, um clique abre o EDIT > MODE.",
-      "type": "free",
-      "license": {
-        "spdx": "LicenseRef-CrownFx-EULA",
-        "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Codex-D_pt-BR.txt"
-      },
-      "redistribution": "allowed",
-      "version": "1.8.2",
-      "download": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-55/Codex-D-1.8.2-win64.zip",
-        "hosts": [
-          "github.com",
-          "release-assets.githubusercontent.com",
-          "objects.githubusercontent.com"
-        ],
-        "sha256": "2f483fc2a67422ba33cb7d6475f9bbd7eefc1ffaf5c14f79737144e35c848241",
-        "size": 80108147,
-        "kind": "zip"
-      },
-      "install": {
-        "kind": "zip-vst3",
-        "destination": "user-vst3",
-        "expect": [
-          {
-            "name": "Codex D.vst3",
-            "type": "dir"
-          }
-        ],
-        "allowedExtensions": [
-          ".vst3",
-          ".json"
-        ],
-        "maxUnpackedBytes": 200000000
-      },
-      "uninstall": {
-        "method": "manifest"
-      },
-      "detect": {
-        "moduleNames": [
-          "Codex D.vst3"
-        ],
-        "names": [
-          "Codex D"
-        ],
-        "manufacturers": [
-          "CrownFx"
-        ]
-      },
-      "requires": {
-        "os": "windows",
-        "arch": "x64"
-      },
-      "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
-      "pageHosts": [
-        "github.com"
-      ],
-      "photo": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/fotos-1/crownfx-codex-d.png",
-        "hosts": [
-          "github.com"
-        ],
-        "sha256": "2d278b471e22ae647f8229209bd5bf7f67bc8c00353bee5fd6939aabf6d93262",
-        "size": 453373
       }
     },
     {
@@ -790,6 +719,77 @@
         ],
         "sha256": "aefa2a432f4f989508a0d228a9bef0ab3914dfe719784d19d6417cc0f739cf77",
         "size": 630879
+      }
+    },
+    {
+      "id": "crownfx-codex-d",
+      "name": "Codex D",
+      "manufacturer": "CrownFx",
+      "category": "Delay",
+      "summary": "Delay multimodo estéreo: 12 modos (Clean, Cloud, Shimmer, Reverse, Tape, BBD...), CTL com Hold/Warp/Twist e Sync com a DAW.",
+      "notes": "Novo na 1.8.3: a tira do LED some o retângulo branco que aparecia atrás dela. O som não muda.",
+      "type": "free",
+      "license": {
+        "spdx": "LicenseRef-CrownFx-EULA",
+        "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Codex-D_pt-BR.txt"
+      },
+      "redistribution": "allowed",
+      "version": "1.8.3",
+      "download": {
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-76/Codex-D-1.8.3-win64.zip",
+        "hosts": [
+          "github.com",
+          "release-assets.githubusercontent.com",
+          "objects.githubusercontent.com"
+        ],
+        "sha256": "6290d3386261742ef48c077d364fa1ae217b6342409f024a0968582614f1e0e8",
+        "size": 80257212,
+        "kind": "zip"
+      },
+      "install": {
+        "kind": "zip-vst3",
+        "destination": "user-vst3",
+        "expect": [
+          {
+            "name": "Codex D.vst3",
+            "type": "dir"
+          }
+        ],
+        "allowedExtensions": [
+          ".vst3",
+          ".json"
+        ],
+        "maxUnpackedBytes": 200000000
+      },
+      "uninstall": {
+        "method": "manifest"
+      },
+      "detect": {
+        "moduleNames": [
+          "Codex D.vst3"
+        ],
+        "names": [
+          "Codex D"
+        ],
+        "manufacturers": [
+          "CrownFx"
+        ]
+      },
+      "requires": {
+        "os": "windows",
+        "arch": "x64"
+      },
+      "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
+      "pageHosts": [
+        "github.com"
+      ],
+      "photo": {
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-76/crownfx-codex-d.png",
+        "hosts": [
+          "github.com"
+        ],
+        "sha256": "2d278b471e22ae647f8229209bd5bf7f67bc8c00353bee5fd6939aabf6d93262",
+        "size": 453373
       }
     }
   ]
