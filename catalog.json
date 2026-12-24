@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 86,
-  "issuedAt": "2026-12-24T15:13:27Z",
-  "expiresAt": "2027-06-22T15:13:27Z",
+  "sequence": 87,
+  "issuedAt": "2026-12-24T15:15:04Z",
+  "expiresAt": "2027-06-22T15:15:04Z",
   "minAppVersion": "5.0.0",
   "allowedHosts": [
     "github.com",
@@ -80,77 +80,6 @@
         ],
         "sha256": "d46faf654e5b54c847f689f0701fc0513d6360e025427935c90dedbac509d6fd",
         "size": 869106
-      }
-    },
-    {
-      "id": "crownfx-echolyre",
-      "name": "Echolyre",
-      "manufacturer": "CrownFx",
-      "category": "Delay",
-      "summary": "Delay com o som da plataforma FV-1: três modos (Mod, Tape e Space), cabeças em razões pitagóricas e Sync com a DAW.",
-      "notes": "Novo na 0.1.8: no Sync, a figura que passa de 975 ms (como 1/2 em andamento lento) toca dividida por 2 e o eco segue no tempo da música, em vez de parar em 975 ms. O resto do som e a faixa do Time não mudam. Inclui o Feedback linear e o Mix sem Volume da 0.1.7.",
-      "type": "free",
-      "license": {
-        "spdx": "LicenseRef-CrownFx-EULA",
-        "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Echolyre_pt-BR.txt"
-      },
-      "redistribution": "allowed",
-      "version": "0.1.8",
-      "download": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-72/Echolyre-0.1.8-win64.zip",
-        "hosts": [
-          "github.com",
-          "release-assets.githubusercontent.com",
-          "objects.githubusercontent.com"
-        ],
-        "sha256": "55f2442099c8ff55514a48dcc32482b698fd5762c4354c3fee3529deb27fbf00",
-        "size": 42909225,
-        "kind": "zip"
-      },
-      "install": {
-        "kind": "zip-vst3",
-        "destination": "user-vst3",
-        "expect": [
-          {
-            "name": "Echolyre.vst3",
-            "type": "dir"
-          }
-        ],
-        "allowedExtensions": [
-          ".vst3",
-          ".json"
-        ],
-        "maxUnpackedBytes": 200000000
-      },
-      "uninstall": {
-        "method": "manifest"
-      },
-      "detect": {
-        "moduleNames": [
-          "Echolyre.vst3"
-        ],
-        "names": [
-          "Echolyre"
-        ],
-        "manufacturers": [
-          "CrownFx"
-        ]
-      },
-      "requires": {
-        "os": "windows",
-        "arch": "x64"
-      },
-      "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
-      "pageHosts": [
-        "github.com"
-      ],
-      "photo": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-72/crownfx-echolyre.png",
-        "hosts": [
-          "github.com"
-        ],
-        "sha256": "dd737e81326b26bcead37a079a9b5ef28d90f69ffb141a8daff68515d8ce60b2",
-        "size": 408928
       }
     },
     {
@@ -790,6 +719,77 @@
         ],
         "sha256": "aefa2a432f4f989508a0d228a9bef0ab3914dfe719784d19d6417cc0f739cf77",
         "size": 630879
+      }
+    },
+    {
+      "id": "crownfx-echolyre",
+      "name": "Echolyre",
+      "manufacturer": "CrownFx",
+      "category": "Delay",
+      "summary": "Delay com o som da plataforma FV-1: três modos (Mod, Tape e Space), cabeças em razões pitagóricas e Sync com a DAW.",
+      "notes": "Novo na 0.1.9: com o pedal desligado o eco que já soava termina e o motor para (antes gastava a CPU toda); o que se toca em bypass não volta ao religar. O som ligado não muda.",
+      "type": "free",
+      "license": {
+        "spdx": "LicenseRef-CrownFx-EULA",
+        "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Echolyre_pt-BR.txt"
+      },
+      "redistribution": "allowed",
+      "version": "0.1.9",
+      "download": {
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-85/Echolyre-0.1.9-win64.zip",
+        "hosts": [
+          "github.com",
+          "release-assets.githubusercontent.com",
+          "objects.githubusercontent.com"
+        ],
+        "sha256": "b2fce0bf255d9b645962d458f0a9e6dc5bd5ad1899a11df32f321b09fc24f8d0",
+        "size": 42909761,
+        "kind": "zip"
+      },
+      "install": {
+        "kind": "zip-vst3",
+        "destination": "user-vst3",
+        "expect": [
+          {
+            "name": "Echolyre.vst3",
+            "type": "dir"
+          }
+        ],
+        "allowedExtensions": [
+          ".vst3",
+          ".json"
+        ],
+        "maxUnpackedBytes": 200000000
+      },
+      "uninstall": {
+        "method": "manifest"
+      },
+      "detect": {
+        "moduleNames": [
+          "Echolyre.vst3"
+        ],
+        "names": [
+          "Echolyre"
+        ],
+        "manufacturers": [
+          "CrownFx"
+        ]
+      },
+      "requires": {
+        "os": "windows",
+        "arch": "x64"
+      },
+      "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
+      "pageHosts": [
+        "github.com"
+      ],
+      "photo": {
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-85/crownfx-echolyre.png",
+        "hosts": [
+          "github.com"
+        ],
+        "sha256": "dd737e81326b26bcead37a079a9b5ef28d90f69ffb141a8daff68515d8ce60b2",
+        "size": 408928
       }
     }
   ]
