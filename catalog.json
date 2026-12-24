@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 80,
-  "issuedAt": "2026-12-24T13:24:57Z",
-  "expiresAt": "2027-06-22T13:24:57Z",
+  "sequence": 81,
+  "issuedAt": "2026-12-24T13:46:17Z",
+  "expiresAt": "2027-06-22T13:46:17Z",
   "minAppVersion": "5.0.0",
   "allowedHosts": [
     "github.com",
@@ -80,77 +80,6 @@
         ],
         "sha256": "3b75fd46869bf32c0e8d4185d3adcab7ab75f6d51b2be1a1ad4c4879d666d07f",
         "size": 346464
-      }
-    },
-    {
-      "id": "crownfx-flatline",
-      "name": "Flatline",
-      "manufacturer": "CrownFx",
-      "category": "Dinâmica",
-      "summary": "Compressor de pedal com OTA em três circuitos: Script (CA3080), Gray (versão cinza) e Reissue (LM13700), com Attack e Blend.",
-      "notes": "Novo: knob Tone do sinal comprimido (no meio = som original), chave de Ruído do circuito real (-95 dBV, desligada por padrão) e medidor com luz de fundo e agulha em 128 quadros que segue o ataque e o release do pedal.",
-      "type": "free",
-      "license": {
-        "spdx": "LicenseRef-CrownFx-EULA",
-        "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Flatline_pt-BR.txt"
-      },
-      "redistribution": "allowed",
-      "version": "1.1.1",
-      "download": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-67/Flatline-1.1.1-win64.zip",
-        "hosts": [
-          "github.com",
-          "release-assets.githubusercontent.com",
-          "objects.githubusercontent.com"
-        ],
-        "sha256": "8b453b8b70415c30181e590fd676dfbd51bdbdf8f466201daf104df50c245cd3",
-        "size": 48643327,
-        "kind": "zip"
-      },
-      "install": {
-        "kind": "zip-vst3",
-        "destination": "user-vst3",
-        "expect": [
-          {
-            "name": "Flatline.vst3",
-            "type": "dir"
-          }
-        ],
-        "allowedExtensions": [
-          ".vst3",
-          ".json"
-        ],
-        "maxUnpackedBytes": 200000000
-      },
-      "uninstall": {
-        "method": "manifest"
-      },
-      "detect": {
-        "moduleNames": [
-          "Flatline.vst3"
-        ],
-        "names": [
-          "Flatline"
-        ],
-        "manufacturers": [
-          "CrownFx"
-        ]
-      },
-      "requires": {
-        "os": "windows",
-        "arch": "x64"
-      },
-      "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
-      "pageHosts": [
-        "github.com"
-      ],
-      "photo": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-67/crownfx-flatline.png",
-        "hosts": [
-          "github.com"
-        ],
-        "sha256": "80055672144af4f53837191e4180af8d4b6cf7a602484b22ba624556a57704e9",
-        "size": 392430
       }
     },
     {
@@ -790,6 +719,77 @@
         ],
         "sha256": "2d278b471e22ae647f8229209bd5bf7f67bc8c00353bee5fd6939aabf6d93262",
         "size": 453373
+      }
+    },
+    {
+      "id": "crownfx-flatline",
+      "name": "Flatline",
+      "manufacturer": "CrownFx",
+      "category": "Dinâmica",
+      "summary": "Compressor de pedal com OTA em três circuitos: Script (CA3080), Gray (versão cinza) e Reissue (LM13700), com Attack e Blend.",
+      "notes": "1.1.2: em High (48 e 96 kHz) o som não some mais depois de alguns segundos, e Sustain e Tone não estalam ao pular de valor (preset ou automação). Desligado no pisante, o pedal para de processar e libera CPU. Segue dual mono, knob Tone, Ruído e medidor de 128 quadros.",
+      "type": "free",
+      "license": {
+        "spdx": "LicenseRef-CrownFx-EULA",
+        "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Flatline_pt-BR.txt"
+      },
+      "redistribution": "allowed",
+      "version": "1.1.2",
+      "download": {
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-79/Flatline-1.1.2-win64.zip",
+        "hosts": [
+          "github.com",
+          "release-assets.githubusercontent.com",
+          "objects.githubusercontent.com"
+        ],
+        "sha256": "4ba19a76e4c4c3178a8a71a1c99ad762aef8a448ed88fbf5966dfb700db3fe83",
+        "size": 48650058,
+        "kind": "zip"
+      },
+      "install": {
+        "kind": "zip-vst3",
+        "destination": "user-vst3",
+        "expect": [
+          {
+            "name": "Flatline.vst3",
+            "type": "dir"
+          }
+        ],
+        "allowedExtensions": [
+          ".vst3",
+          ".json"
+        ],
+        "maxUnpackedBytes": 200000000
+      },
+      "uninstall": {
+        "method": "manifest"
+      },
+      "detect": {
+        "moduleNames": [
+          "Flatline.vst3"
+        ],
+        "names": [
+          "Flatline"
+        ],
+        "manufacturers": [
+          "CrownFx"
+        ]
+      },
+      "requires": {
+        "os": "windows",
+        "arch": "x64"
+      },
+      "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
+      "pageHosts": [
+        "github.com"
+      ],
+      "photo": {
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-79/crownfx-flatline.png",
+        "hosts": [
+          "github.com"
+        ],
+        "sha256": "80055672144af4f53837191e4180af8d4b6cf7a602484b22ba624556a57704e9",
+        "size": 392430
       }
     }
   ]
