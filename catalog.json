@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 83,
-  "issuedAt": "2026-12-24T15:08:25Z",
-  "expiresAt": "2027-06-22T15:08:25Z",
+  "sequence": 84,
+  "issuedAt": "2026-12-24T15:10:01Z",
+  "expiresAt": "2027-06-22T15:10:01Z",
   "minAppVersion": "5.0.0",
   "allowedHosts": [
     "github.com",
@@ -222,77 +222,6 @@
         ],
         "sha256": "dd737e81326b26bcead37a079a9b5ef28d90f69ffb141a8daff68515d8ce60b2",
         "size": 408928
-      }
-    },
-    {
-      "id": "crownfx-drive-gt",
-      "name": "Drive GT",
-      "manufacturer": "CrownFx",
-      "category": "Drive",
-      "summary": "Overdrive do pedal verde clássico: versões 808, 9, 10 e HW, modos Normal, +, Hot e Turbo, booster Pre/Post e fonte 9/18 V.",
-      "notes": "1.1.8: sem buracos no som nem apito com Boost alto e guitarra forte (o cálculo do circuito não falha mais); metade da CPU com guitarra mono; o timbre não muda",
-      "type": "free",
-      "license": {
-        "spdx": "LicenseRef-CrownFx-EULA",
-        "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Drive-GT_pt-BR.txt"
-      },
-      "redistribution": "allowed",
-      "version": "1.1.8",
-      "download": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-73/Drive-GT-1.1.8-win64.zip",
-        "hosts": [
-          "github.com",
-          "release-assets.githubusercontent.com",
-          "objects.githubusercontent.com"
-        ],
-        "sha256": "46f6ae4827ef77c2dd648cf1310e9d69b9de359621dbe6903f8a355f965279b3",
-        "size": 52501905,
-        "kind": "zip"
-      },
-      "install": {
-        "kind": "zip-vst3",
-        "destination": "user-vst3",
-        "expect": [
-          {
-            "name": "Drive GT.vst3",
-            "type": "dir"
-          }
-        ],
-        "allowedExtensions": [
-          ".vst3",
-          ".json"
-        ],
-        "maxUnpackedBytes": 200000000
-      },
-      "uninstall": {
-        "method": "manifest"
-      },
-      "detect": {
-        "moduleNames": [
-          "Drive GT.vst3"
-        ],
-        "names": [
-          "Drive GT"
-        ],
-        "manufacturers": [
-          "CrownFx"
-        ]
-      },
-      "requires": {
-        "os": "windows",
-        "arch": "x64"
-      },
-      "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
-      "pageHosts": [
-        "github.com"
-      ],
-      "photo": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-73/crownfx-drive-gt.png",
-        "hosts": [
-          "github.com"
-        ],
-        "sha256": "ce711feb653367a9409cd09fb02887a1feb5760fcfa38533f9513c164b316503",
-        "size": 442052
       }
     },
     {
@@ -790,6 +719,77 @@
         ],
         "sha256": "20c3ce94eae6cc35660f738a9eae78e2c843a95fb83dea73df50c92029c62c05",
         "size": 336996
+      }
+    },
+    {
+      "id": "crownfx-drive-gt",
+      "name": "Drive GT",
+      "manufacturer": "CrownFx",
+      "category": "Drive",
+      "summary": "Overdrive do pedal verde clássico: versões 808, 9, 10 e HW, modos Normal, +, Hot e Turbo, booster Pre/Post e fonte 9/18 V.",
+      "notes": "Novo na 1.1.9: com o pedal desligado o plugin não processa mais o circuito (antes gastava a CPU toda) e some o retângulo branco ao apertar os botões. O som ligado não muda.",
+      "type": "free",
+      "license": {
+        "spdx": "LicenseRef-CrownFx-EULA",
+        "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Drive-GT_pt-BR.txt"
+      },
+      "redistribution": "allowed",
+      "version": "1.1.9",
+      "download": {
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-82/Drive-GT-1.1.9-win64.zip",
+        "hosts": [
+          "github.com",
+          "release-assets.githubusercontent.com",
+          "objects.githubusercontent.com"
+        ],
+        "sha256": "7eb112b56c89e063884c7aef0e8b5d4f85c43f0b301c4a95704d76b26d361c1a",
+        "size": 52502470,
+        "kind": "zip"
+      },
+      "install": {
+        "kind": "zip-vst3",
+        "destination": "user-vst3",
+        "expect": [
+          {
+            "name": "Drive GT.vst3",
+            "type": "dir"
+          }
+        ],
+        "allowedExtensions": [
+          ".vst3",
+          ".json"
+        ],
+        "maxUnpackedBytes": 200000000
+      },
+      "uninstall": {
+        "method": "manifest"
+      },
+      "detect": {
+        "moduleNames": [
+          "Drive GT.vst3"
+        ],
+        "names": [
+          "Drive GT"
+        ],
+        "manufacturers": [
+          "CrownFx"
+        ]
+      },
+      "requires": {
+        "os": "windows",
+        "arch": "x64"
+      },
+      "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
+      "pageHosts": [
+        "github.com"
+      ],
+      "photo": {
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-82/crownfx-drive-gt.png",
+        "hosts": [
+          "github.com"
+        ],
+        "sha256": "ce711feb653367a9409cd09fb02887a1feb5760fcfa38533f9513c164b316503",
+        "size": 442052
       }
     }
   ]
