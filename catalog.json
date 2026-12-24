@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 84,
-  "issuedAt": "2026-12-24T15:10:01Z",
-  "expiresAt": "2027-06-22T15:10:01Z",
+  "sequence": 85,
+  "issuedAt": "2026-12-24T15:11:53Z",
+  "expiresAt": "2027-06-22T15:11:53Z",
   "minAppVersion": "5.0.0",
   "allowedHosts": [
     "github.com",
@@ -11,77 +11,6 @@
   ],
   "revoked": [],
   "entries": [
-    {
-      "id": "crownfx-deepwave",
-      "name": "Deepwave",
-      "manufacturer": "CrownFx",
-      "category": "Modulação",
-      "summary": "Chorus analógico de pedal em duas versões: o circuito original e a placa modificada.",
-      "notes": "Novo na 0.2.4: atraso e agudos do chorus mais próximos do CE-2 real (medidos em vídeos do pedal).",
-      "type": "free",
-      "license": {
-        "spdx": "LicenseRef-CrownFx-EULA",
-        "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Deepwave_pt-BR.txt"
-      },
-      "redistribution": "allowed",
-      "version": "0.2.4",
-      "download": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-47/Deepwave-0.2.4-win64.zip",
-        "hosts": [
-          "github.com",
-          "release-assets.githubusercontent.com",
-          "objects.githubusercontent.com"
-        ],
-        "sha256": "919016d971c5a20add84d54724bba0ed45fc2c79fc788906b1237b759eb563d5",
-        "size": 22024303,
-        "kind": "zip"
-      },
-      "install": {
-        "kind": "zip-vst3",
-        "destination": "user-vst3",
-        "expect": [
-          {
-            "name": "Deepwave.vst3",
-            "type": "dir"
-          }
-        ],
-        "allowedExtensions": [
-          ".vst3",
-          ".json"
-        ],
-        "maxUnpackedBytes": 30125502
-      },
-      "uninstall": {
-        "method": "manifest"
-      },
-      "detect": {
-        "moduleNames": [
-          "Deepwave.vst3"
-        ],
-        "names": [
-          "Deepwave"
-        ],
-        "manufacturers": [
-          "CrownFx"
-        ]
-      },
-      "requires": {
-        "os": "windows",
-        "arch": "x64"
-      },
-      "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
-      "pageHosts": [
-        "github.com"
-      ],
-      "photo": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/fotos-1/crownfx-deepwave.png",
-        "hosts": [
-          "github.com"
-        ],
-        "sha256": "3b75fd46869bf32c0e8d4185d3adcab7ab75f6d51b2be1a1ad4c4879d666d07f",
-        "size": 346464
-      }
-    },
     {
       "id": "crownfx-neon-tide",
       "name": "Neon Tide",
@@ -790,6 +719,77 @@
         ],
         "sha256": "ce711feb653367a9409cd09fb02887a1feb5760fcfa38533f9513c164b316503",
         "size": 442052
+      }
+    },
+    {
+      "id": "crownfx-deepwave",
+      "name": "Deepwave",
+      "manufacturer": "CrownFx",
+      "category": "Modulação",
+      "summary": "Chorus analógico de pedal em duas versões: o circuito original e a placa modificada.",
+      "notes": "Novo na 0.2.5: com o pedal desligado (bypass True) o plugin não processa mais o chorus nem o BBD (antes gastava a CPU toda). O som ligado não muda.",
+      "type": "free",
+      "license": {
+        "spdx": "LicenseRef-CrownFx-EULA",
+        "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Deepwave_pt-BR.txt"
+      },
+      "redistribution": "allowed",
+      "version": "0.2.5",
+      "download": {
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-83/Deepwave-0.2.5-win64.zip",
+        "hosts": [
+          "github.com",
+          "release-assets.githubusercontent.com",
+          "objects.githubusercontent.com"
+        ],
+        "sha256": "ed8c030a4fdf992bd257d41e7c8ccc15a42f83eb18164922b39e54b379a947b6",
+        "size": 22862912,
+        "kind": "zip"
+      },
+      "install": {
+        "kind": "zip-vst3",
+        "destination": "user-vst3",
+        "expect": [
+          {
+            "name": "Deepwave.vst3",
+            "type": "dir"
+          }
+        ],
+        "allowedExtensions": [
+          ".vst3",
+          ".json"
+        ],
+        "maxUnpackedBytes": 200000000
+      },
+      "uninstall": {
+        "method": "manifest"
+      },
+      "detect": {
+        "moduleNames": [
+          "Deepwave.vst3"
+        ],
+        "names": [
+          "Deepwave"
+        ],
+        "manufacturers": [
+          "CrownFx"
+        ]
+      },
+      "requires": {
+        "os": "windows",
+        "arch": "x64"
+      },
+      "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
+      "pageHosts": [
+        "github.com"
+      ],
+      "photo": {
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-83/crownfx-deepwave.png",
+        "hosts": [
+          "github.com"
+        ],
+        "sha256": "3b75fd46869bf32c0e8d4185d3adcab7ab75f6d51b2be1a1ad4c4879d666d07f",
+        "size": 346464
       }
     }
   ]
