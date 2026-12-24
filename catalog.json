@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 85,
-  "issuedAt": "2026-12-24T15:11:53Z",
-  "expiresAt": "2027-06-22T15:11:53Z",
+  "sequence": 86,
+  "issuedAt": "2026-12-24T15:13:27Z",
+  "expiresAt": "2027-06-22T15:13:27Z",
   "minAppVersion": "5.0.0",
   "allowedHosts": [
     "github.com",
@@ -222,77 +222,6 @@
         ],
         "sha256": "7dab7db465f02d51d2f8b6780522c8672e09dd244199550f396d1d03584f718e",
         "size": 419758
-      }
-    },
-    {
-      "id": "crownfx-lamina",
-      "name": "Lamina",
-      "manufacturer": "CrownFx",
-      "category": "Reverb",
-      "summary": "Reverb em dois modos: Plate, com o decaimento da placa de aço de estúdio, e Hall, com as reflexões de uma sala de concerto.",
-      "notes": "Novo na 1.1.2: o Width não estala mais ao mexer ou pular de valor, a chave Plate/Hall anima em todo clique e some o retângulo branco atrás dela. O som não muda.",
-      "type": "free",
-      "license": {
-        "spdx": "LicenseRef-CrownFx-EULA",
-        "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Lamina_pt-BR.txt"
-      },
-      "redistribution": "allowed",
-      "version": "1.1.2",
-      "download": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-75/Lamina-1.1.2-win64.zip",
-        "hosts": [
-          "github.com",
-          "release-assets.githubusercontent.com",
-          "objects.githubusercontent.com"
-        ],
-        "sha256": "2dcb7b9470708215b5129f4c6138ec9e7b4b1aea8a721dce253a3d1b86005b3b",
-        "size": 52660327,
-        "kind": "zip"
-      },
-      "install": {
-        "kind": "zip-vst3",
-        "destination": "user-vst3",
-        "expect": [
-          {
-            "name": "Lamina.vst3",
-            "type": "dir"
-          }
-        ],
-        "allowedExtensions": [
-          ".vst3",
-          ".json"
-        ],
-        "maxUnpackedBytes": 200000000
-      },
-      "uninstall": {
-        "method": "manifest"
-      },
-      "detect": {
-        "moduleNames": [
-          "Lamina.vst3"
-        ],
-        "names": [
-          "Lamina"
-        ],
-        "manufacturers": [
-          "CrownFx"
-        ]
-      },
-      "requires": {
-        "os": "windows",
-        "arch": "x64"
-      },
-      "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
-      "pageHosts": [
-        "github.com"
-      ],
-      "photo": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-75/crownfx-lamina.png",
-        "hosts": [
-          "github.com"
-        ],
-        "sha256": "aefa2a432f4f989508a0d228a9bef0ab3914dfe719784d19d6417cc0f739cf77",
-        "size": 630879
       }
     },
     {
@@ -790,6 +719,77 @@
         ],
         "sha256": "3b75fd46869bf32c0e8d4185d3adcab7ab75f6d51b2be1a1ad4c4879d666d07f",
         "size": 346464
+      }
+    },
+    {
+      "id": "crownfx-lamina",
+      "name": "Lamina",
+      "manufacturer": "CrownFx",
+      "category": "Reverb",
+      "summary": "Reverb em dois modos: Plate, com o decaimento da placa de aço de estúdio, e Hall, com as reflexões de uma sala de concerto.",
+      "notes": "Novo na 1.1.3: com o pedal desligado o reverb termina a cauda que já soava e então para de processar (antes gastava a CPU toda). O som ligado não muda.",
+      "type": "free",
+      "license": {
+        "spdx": "LicenseRef-CrownFx-EULA",
+        "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Lamina_pt-BR.txt"
+      },
+      "redistribution": "allowed",
+      "version": "1.1.3",
+      "download": {
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-84/Lamina-1.1.3-win64.zip",
+        "hosts": [
+          "github.com",
+          "release-assets.githubusercontent.com",
+          "objects.githubusercontent.com"
+        ],
+        "sha256": "0a11b065e3a34d1d5e25358c1c9458a3073bfb1e8388fb54499a2f169772e6c1",
+        "size": 52660676,
+        "kind": "zip"
+      },
+      "install": {
+        "kind": "zip-vst3",
+        "destination": "user-vst3",
+        "expect": [
+          {
+            "name": "Lamina.vst3",
+            "type": "dir"
+          }
+        ],
+        "allowedExtensions": [
+          ".vst3",
+          ".json"
+        ],
+        "maxUnpackedBytes": 200000000
+      },
+      "uninstall": {
+        "method": "manifest"
+      },
+      "detect": {
+        "moduleNames": [
+          "Lamina.vst3"
+        ],
+        "names": [
+          "Lamina"
+        ],
+        "manufacturers": [
+          "CrownFx"
+        ]
+      },
+      "requires": {
+        "os": "windows",
+        "arch": "x64"
+      },
+      "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
+      "pageHosts": [
+        "github.com"
+      ],
+      "photo": {
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-84/crownfx-lamina.png",
+        "hosts": [
+          "github.com"
+        ],
+        "sha256": "aefa2a432f4f989508a0d228a9bef0ab3914dfe719784d19d6417cc0f739cf77",
+        "size": 630879
       }
     }
   ]
