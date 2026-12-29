@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 89,
-  "issuedAt": "2026-12-24T23:38:08Z",
-  "expiresAt": "2027-06-22T23:38:08Z",
+  "sequence": 90,
+  "issuedAt": "2026-12-29T14:14:34Z",
+  "expiresAt": "2027-06-27T14:14:34Z",
   "minAppVersion": "5.0.0",
   "allowedHosts": [
     "github.com",
@@ -862,6 +862,69 @@
         "sha256": "ef891e22b0269d50760215a1c99bc2f07fb4d5bcc7ab5cbe69fb76b2bb01f731",
         "size": 572946
       }
+    },
+    {
+      "id": "crownfx-bicolor",
+      "name": "Bicolor",
+      "manufacturer": "CrownFx",
+      "category": "Drive",
+      "summary": "Dois overdrives em série (vermelho e amarelo), cada um com Drive, Tone, Volume e três modos. Versão de teste.",
+      "notes": "Versão de teste (0.1.0), tela provisória.",
+      "type": "free",
+      "license": {
+        "spdx": "LicenseRef-CrownFx-EULA",
+        "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_Bicolor_pt-BR.txt"
+      },
+      "redistribution": "allowed",
+      "version": "0.1.0",
+      "download": {
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-88/Bicolor-0.1.0-win64.zip",
+        "hosts": [
+          "github.com",
+          "release-assets.githubusercontent.com",
+          "objects.githubusercontent.com"
+        ],
+        "sha256": "8eda36b5dba87c18d787988c9880dacafdea04e9be9dabc1a5b865258b361312",
+        "size": 2400521,
+        "kind": "zip"
+      },
+      "install": {
+        "kind": "zip-vst3",
+        "destination": "user-vst3",
+        "expect": [
+          {
+            "name": "Bicolor.vst3",
+            "type": "dir"
+          }
+        ],
+        "allowedExtensions": [
+          ".vst3",
+          ".json"
+        ],
+        "maxUnpackedBytes": 200000000
+      },
+      "uninstall": {
+        "method": "manifest"
+      },
+      "detect": {
+        "moduleNames": [
+          "Bicolor.vst3"
+        ],
+        "names": [
+          "Bicolor"
+        ],
+        "manufacturers": [
+          "CrownFx"
+        ]
+      },
+      "requires": {
+        "os": "windows",
+        "arch": "x64"
+      },
+      "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
+      "pageHosts": [
+        "github.com"
+      ]
     }
   ]
 }
