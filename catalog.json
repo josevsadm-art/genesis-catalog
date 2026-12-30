@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 90,
-  "issuedAt": "2026-12-29T14:14:34Z",
-  "expiresAt": "2027-06-27T14:14:34Z",
+  "sequence": 91,
+  "issuedAt": "2026-12-30T01:18:49Z",
+  "expiresAt": "2027-06-28T01:18:49Z",
   "minAppVersion": "5.0.0",
   "allowedHosts": [
     "github.com",
@@ -793,77 +793,6 @@
       }
     },
     {
-      "id": "crownfx-fuzzmuff",
-      "name": "FuzzMuff",
-      "manufacturer": "CrownFx",
-      "category": "Drive",
-      "summary": "Fuzz de quatro transistores com três versões do circuito (66, 73 e 91): Sustain, Tone e Volume.",
-      "notes": "Primeira versão na Loja (0.1.0).",
-      "type": "free",
-      "license": {
-        "spdx": "LicenseRef-CrownFx-EULA",
-        "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_FuzzMuff_pt-BR.txt"
-      },
-      "redistribution": "allowed",
-      "version": "0.1.0",
-      "download": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-87/FuzzMuff-0.1.0-win64.zip",
-        "hosts": [
-          "github.com",
-          "release-assets.githubusercontent.com",
-          "objects.githubusercontent.com"
-        ],
-        "sha256": "6557b0fd1df0a543546dc60fc4ec7b43ee331bd9aa842967d9ff3436cb6879ad",
-        "size": 27464883,
-        "kind": "zip"
-      },
-      "install": {
-        "kind": "zip-vst3",
-        "destination": "user-vst3",
-        "expect": [
-          {
-            "name": "FuzzMuff.vst3",
-            "type": "dir"
-          }
-        ],
-        "allowedExtensions": [
-          ".vst3",
-          ".json"
-        ],
-        "maxUnpackedBytes": 200000000
-      },
-      "uninstall": {
-        "method": "manifest"
-      },
-      "detect": {
-        "moduleNames": [
-          "FuzzMuff.vst3"
-        ],
-        "names": [
-          "FuzzMuff"
-        ],
-        "manufacturers": [
-          "CrownFx"
-        ]
-      },
-      "requires": {
-        "os": "windows",
-        "arch": "x64"
-      },
-      "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
-      "pageHosts": [
-        "github.com"
-      ],
-      "photo": {
-        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-87/crownfx-fuzzmuff.png",
-        "hosts": [
-          "github.com"
-        ],
-        "sha256": "ef891e22b0269d50760215a1c99bc2f07fb4d5bcc7ab5cbe69fb76b2bb01f731",
-        "size": 572946
-      }
-    },
-    {
       "id": "crownfx-bicolor",
       "name": "Bicolor",
       "manufacturer": "CrownFx",
@@ -925,6 +854,77 @@
       "pageHosts": [
         "github.com"
       ]
+    },
+    {
+      "id": "crownfx-fuzzmuff",
+      "name": "FuzzMuff",
+      "manufacturer": "CrownFx",
+      "category": "Drive",
+      "summary": "Fuzz de quatro transistores com três versões do circuito (66, 73 e 91), Gate de ruído, Input, Output e Qualidade 2x/4x.",
+      "notes": "Novo na 0.1.1: Gate de ruído (em 0 fica desligado), Input e Output, e Qualidade 2x/4x (2x gasta menos CPU). Mexer no Tone não estala mais.",
+      "type": "free",
+      "license": {
+        "spdx": "LicenseRef-CrownFx-EULA",
+        "url": "https://github.com/josevsadm-art/genesis-catalog/blob/main/licencas/EULA_FuzzMuff_pt-BR.txt"
+      },
+      "redistribution": "allowed",
+      "version": "0.1.1",
+      "download": {
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-89/FuzzMuff-0.1.1-win64.zip",
+        "hosts": [
+          "github.com",
+          "release-assets.githubusercontent.com",
+          "objects.githubusercontent.com"
+        ],
+        "sha256": "51e6ddfb13b8c9e07393d5fccaf4861060b999ca5bb4ccd5e187b369797edc52",
+        "size": 29879179,
+        "kind": "zip"
+      },
+      "install": {
+        "kind": "zip-vst3",
+        "destination": "user-vst3",
+        "expect": [
+          {
+            "name": "FuzzMuff.vst3",
+            "type": "dir"
+          }
+        ],
+        "allowedExtensions": [
+          ".vst3",
+          ".json"
+        ],
+        "maxUnpackedBytes": 200000000
+      },
+      "uninstall": {
+        "method": "manifest"
+      },
+      "detect": {
+        "moduleNames": [
+          "FuzzMuff.vst3"
+        ],
+        "names": [
+          "FuzzMuff"
+        ],
+        "manufacturers": [
+          "CrownFx"
+        ]
+      },
+      "requires": {
+        "os": "windows",
+        "arch": "x64"
+      },
+      "officialPage": "https://github.com/josevsadm-art/genesis-catalog",
+      "pageHosts": [
+        "github.com"
+      ],
+      "photo": {
+        "url": "https://github.com/josevsadm-art/genesis-catalog/releases/download/crownfx-89/crownfx-fuzzmuff.png",
+        "hosts": [
+          "github.com"
+        ],
+        "sha256": "ef891e22b0269d50760215a1c99bc2f07fb4d5bcc7ab5cbe69fb76b2bb01f731",
+        "size": 572946
+      }
     }
   ]
 }
